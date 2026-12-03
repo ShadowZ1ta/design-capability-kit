@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>前端设计风格总库 · 68 种风格样张</title>
+<meta name="description" content="68 种前端设计风格，每条带一张可视化样张：网页/deck/信息图各 20 种 + 自有在用风格，可搜索筛选、按温度与分区过滤。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23122842'/%3E%3Cpath d='M9 22V10h5.5a4 4 0 010 8H9' stroke='%23c8ff4d' stroke-width='2.4' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>前端设计风格总库</h1>
+  <p>68 种风格，每条一张样张（网页 / deck / 信息图各 20 + 自有在用 8）。选中 → 点卡片看 DNA 与实现法；新增风格只改 <code style="font:400 12px var(--mono)">styles-source.json</code> 再跑 <code style="font:400 12px var(--mono)">python3 scripts/build_styles.py</code>。</p>
+  <div class="kpis">
+    <div class="kpi"><b id="kpi-total">68</b><span>风格总数</span></div>
+    <div class="kpi"><b id="kpi-bold">25</b><span>大胆派（占多数）</span></div>
+    <div class="kpi"><b id="kpi-own">8</b><span>自有在用风格</span></div>
+    <div class="kpi"><b id="kpi-sec">4</b><span>分区数</span></div>
+  </div>
+</header>
+
+<div class="toolbar">
+  <input id="q" type="search" placeholder="搜风格名 / 适用场景 / 关键词（如 报表、暗色、衬线）" aria-label="搜索风格">
+  <div class="chipbar" id="secbar" role="group" aria-label="按分区筛选"></div>
+  <div class="chipbar" id="tempbar" role="group" aria-label="按温度筛选"></div>
+  <button class="chip" id="reset" type="button">清空</button>
+  <span class="count" id="count"></span>
+</div>
+
+<main>
+  <div class="grid" id="cards"></div>
+</main>
+
+<footer>
+  数据来源：<code style="font:400 11.5px var(--mono)">styles-source.json</code>（网页/PPT/信息图三区整理自开源项目 Huashu-Design 风格库，MIT）· 生成时间 2026-11-25 · 还原度指纯 HTML/CSS 无生图下的可还原程度，&lt;70% 必须在用时写明降级部分。
+</footer>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

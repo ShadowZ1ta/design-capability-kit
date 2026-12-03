@@ -1,0 +1,128 @@
+/* ============================================================
+   Design Capability Kit · 令牌基线
+   三件事先定：圆角 --r、间距基数 --sp、强调色 --brand
+   ============================================================ */
+
+:root {
+  /* ---- 基线（浅色） ---- */
+  --ink: #0f172a;          /* 主文字 */
+  --ink-2: #475569;        /* 次级文字 */
+  --muted: #667085;        /* 辅助文字（白底下限，再浅就判对比度不足） */
+  --line: #e8ebf0;
+  --bg: #f5f6f8;
+  --card: #ffffff;
+  --brand: #2f6bff;        /* 唯一强调色（描边/图标/链接） */
+  --brand-solid: #1d5ee0;  /* 实心按钮底色：白字对比度 5.6:1；上面的 --brand 白字只有 4.5:1，临界 */
+  --on-brand: #ffffff;
+  --brand-soft: #eef3ff;
+  --ok: #0e9f6e;
+  --warn: #b25e09;
+  --bad: #dc2626;
+
+  /* ---- 几何：只用这几档 ---- */
+  --r: 16px;               /* 8 / 12 / 16 / 24；内层 = 外层 − 内边距 */
+  --r-sm: 12px;
+  --sp: 8px;               /* 间距只用 4 8 12 16 24 32 40 48 64 */
+  --shadow: 0 1px 2px rgba(15, 23, 42, .06), 0 10px 30px rgba(15, 23, 42, .06);
+
+  --font: "Geist", "Manrope", -apple-system, BlinkMacSystemFont, "Segoe UI",
+          "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC",
+          system-ui, sans-serif;
+  --mono: ui-monospace, "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace;
+}
+
+/* ---- 深色：色值单独给一档，不要复用浅色 ---- */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --ink: #e8ecef; --ink-2: #a9b3bb; --muted: #8a94a3; --line: #262c30;
+    --bg: #0b0f17; --card: #151a22; --brand: #4b83fb; --brand-soft: #16233a;
+    --brand-solid: #2563eb; --on-brand: #ffffff;   /* 深底下 #4b83fb 配白字只有 3.5:1，按钮要更深 */
+    --ok: #4dd7a0; --warn: #ffb547; --bad: #ff6b6b;   /* 状态色深色单独一档，复用浅色值会看不清 */
+    --shadow: 0 1px 2px rgba(0,0,0,.4), inset 0 1px 0 rgba(255,255,255,.035);
+  }
+}
+
+/* ============================================================
+   8 套已在真实项目用过的配色 —— 按需覆盖 :root
+   规则：状态色只编码状态；分类一律中性标签；数据区不用渐变
+   ============================================================ */
+
+/* 1 · 深海蓝数据工作台（B 类，信息密度优先） */
+[data-theme="deep-navy"] {
+  --brand: #2563eb; --brand-soft: #eaf1fb; --bg: #f4f7fb; --card: #fff;
+  --line: #dfe6f0; --ink: #0f172a; --ink-2: #475569; --muted: #64748b;
+  --ok: #1b7a43; --warn: #b25e09; --bad: #b42318;
+  --header: #122842; --header-bar: #16324f;
+}
+[data-theme="deep-navy"][data-dark] {
+  --bg: #0b0f17; --card: #121826; --line: #253142; --brand: #4b83fb;
+}
+
+/* 2 · 深色数据周报（C 类偏 B；双主体强调） */
+[data-theme="dark-weekly"] {
+  --bg: #0d0f10; --card: #181c1f; --card-2: #121618; --line: #262c30;
+  --ink: #e8ecef; --ink-2: #a9b3bb; --muted: #8a94a3;
+  --accent-a: #c8ff4d; --accent-b: #5ad1ff;
+  --ok: #4dd7a0; --warn: #ffb547; --bad: #ff6b6b; --r: 12px;
+}
+
+/* 3 · 石墨黑 + 荧光绿（汇报 deck） */
+[data-theme="graphite-acid"] {
+  --bg: #0c0e0d; --card: #151816; --ink: #f3f1e8; --ink-2: #c9cbc2;
+  --muted: #9c9f98; --acid: #b9f65d; --acid-2: #74e8a4; --warm: #d3a06f;
+}
+/* --warm 只用于「人工边界 / 例外」，不用红色粗框 */
+
+/* 4 · 潮流贴纸 Bento（D 类个人页） */
+[data-theme="sticker-bento"] {
+  --bg: #fff6ea; --card: #fffdf8; --ink: #1b1426; --line: #1b1426;
+  --red: #ff4d6d; --yel: #ffd23f; --grn: #3ddc97; --blu: #7cc0ff; --lil: #cbbcff;
+  --r: 20px;
+  --border: 3px solid #1b1426;
+  --shadow: 5px 5px 0 #1b1426;   /* 硬阴影，不用模糊 */
+}
+
+/* 5 · 流程作业浅蓝（多步流程的现场页） */
+[data-theme="workflow-light"] {
+  --bg: #f5f6f8; --card: #fff; --ink: #0f172a; --ink-2: #475569; --muted: #64748b;
+  --line: #e8ebf0; --brand: #2f6bff; --brand-soft: #eef3ff;
+  --entity-a: #1d4ed8; --entity-b: #6d28d9; --ok: #0e9f6e; --bad: #dc2626;
+}
+
+/* 6 · 新拟物 Soft UI（手法级：让控件「好按」） */
+[data-theme="soft-ui"] {
+  --bg: #f4efe7; --card: #f4efe7; --ink: #3d3730; --line: transparent; --r: 24px;
+  --shadow: -6px -6px 14px rgba(255,255,255,.75), 6px 6px 14px rgba(163,150,133,.35);
+  --shadow-in: inset -4px -4px 10px rgba(255,255,255,.7), inset 4px 4px 10px rgba(163,150,133,.35);
+}
+
+/* 7 · 玻璃拟态面板（手法级：只用于氛围层与浮层，数据表不加模糊） */
+[data-theme="glass"] {
+  --bg: #0a0d14; --card: rgba(255,255,255,.05); --ink: #e9eef6; --ink-2: #a9b3bb;
+  --line: rgba(255,255,255,.08); --blur: blur(18px);
+}
+
+/* 8 · 手帐插画（C 类内容长页；实拍先转插画再入页） */
+[data-theme="handbook"] {
+  --bg: #fbf6ee; --card: #fffdf7; --ink: #3a3226; --ink-2: #6b6152;
+  --line: #e6dbc9; --accent: #c98b5e; --r: 18px;
+}
+
+/* ============================================================
+   工具类（每个页面都该有）
+   ============================================================ */
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body {
+  background: var(--bg); color: var(--ink); font-family: var(--font);
+  line-height: 1.7; -webkit-font-smoothing: antialiased; text-wrap: pretty;
+}
+.num { font-variant-numeric: tabular-nums; }
+.nw  { white-space: nowrap; }
+.mono{ font-family: var(--mono); }
+.scroll { overflow-x: auto; }
+[hidden] { display: none !important; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}

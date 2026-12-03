@@ -1,0 +1,6 @@
+.DS_Store
+__pycache__/
+*.pyc
+shots/
+*.log
+node_modules/

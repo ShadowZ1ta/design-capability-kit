@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>数据看板起步页 · Design Capability Kit</title>
+<meta name="description" content="B 类数据看板起步模板：KPI 兼筛选、宽表横滑、状态色、空态、深色模式。">
+<link rel="stylesheet" href="tokens.css">
+<style>
+  body { font-size: 14px; }
+  .shell { max-width: 1440px; margin: 0 auto; padding: 0 24px 48px; }
+  header.top {
+    background: var(--header, #122842); color: #f3f6fb;
+    padding: 20px max(24px, calc((100vw - 1440px) / 2 + 24px)) 18px; margin: 0 0 24px;
+    display: flex; align-items: baseline; gap: 16px; flex-wrap: wrap;
+  }
+  header.top h1 { font-size: 20px; font-weight: 650; margin: 0; letter-spacing: .01em; }
+  header.top .meta { font-size: 12.5px; color: #a9bccf; margin-left: auto; }
+  /* KPI 兼作筛选器：点击即筛，0 条的状态按钮不渲染 */
+  .kpis { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 12px; margin-bottom: 20px; }
+  .kpi {
+    background: var(--card); border: 1px solid var(--line); border-radius: var(--r);
+    padding: 14px 16px; text-align: left; cursor: pointer; font: inherit; color: inherit;
+    transition: border-color .15s;
+  }
+  .kpi:hover { border-color: var(--brand); }
+  .kpi[aria-pressed="true"] { border-color: var(--brand); box-shadow: inset 0 0 0 1px var(--brand); }
+  .kpi:focus-visible { outline: 2px solid var(--brand); outline-offset: 2px; }
+  .kpi .k, .kpi .v, .kpi .p { display: block; }
+  .kpi .k { font-size: 12.5px; color: var(--ink-2); }
+  .kpi .v { font-size: 26px; font-weight: 650; font-variant-numeric: tabular-nums; margin-top: 2px; }
+  .kpi .p { font-size: 12px; color: var(--ink-2); margin-top: 2px; }
+  /* 筛选条 */
+  .filters { display: flex; gap: 12px; flex-wrap: wrap; align-items: flex-end; margin-bottom: 12px; }
+  .filters label { display: flex; flex-direction: column; gap: 4px; font-size: 12.5px; color: var(--muted); }
+  .filters select { min-height: 40px; min-width: 160px; padding: 0 10px; font: inherit; color: var(--ink);
+    background: var(--card); border: 1px solid var(--line); border-radius: 10px; }
+  .filters .spacer { flex: 1; }
+  .btn { min-height: 40px; padding: 0 14px; border-radius: 10px; border: 1px solid var(--line);
+    background: var(--card); color: var(--ink); font: inherit; cursor: pointer; }
+  .btn.primary { background: var(--brand-solid); border-color: var(--brand-solid);
+    color: var(--on-brand); font-weight: 600; }
+  .btn:disabled { opacity: .45; cursor: not-allowed; }
+  .hint { display: none; font-size: 12.5px; color: var(--muted); margin-bottom: 8px; }
+  /* 宽表：包一层横滑容器，判读列（状态）放第 2 列 */
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: var(--r); box-shadow: var(--shadow); }
+  .scroll { overflow-x: auto; border-radius: var(--r); }
+  table { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+  th, td { padding: 11px 14px; text-align: left; border-bottom: 1px solid var(--line); white-space: nowrap; }
+  th { font-size: 12.5px; font-weight: 600; color: var(--ink-2); }
+  td.num, th.num { font-variant-numeric: tabular-nums; }
+  td.wrap { white-space: normal; min-width: 180px; max-width: 280px; }
+  tr:last-child td { border-bottom: 0; }
+  /* 状态：颜色只编码状态，且不只靠颜色（有文字 + 圆点） */
+  .st { display: inline-flex; align-items: center; gap: 6px; font-size: 12.5px; font-weight: 600; }
+  .st::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: currentColor; }
+  .st.ok { color: var(--ok); } .st.warn { color: var(--warn); } .st.bad { color: var(--bad); }
+  .empty { padding: 48px 24px; text-align: center; color: var(--muted); font-size: 13.5px; line-height: 1.9; }
+  .empty b { display: block; color: var(--ink); font-size: 14.5px; margin-bottom: 4px; }
+  .foot { margin-top: 12px; font-size: 12px; color: var(--muted); display: flex; gap: 16px; flex-wrap: wrap; }
+  @media (max-width: 700px) {
+    .kpis { grid-template-columns: repeat(2, minmax(0,1fr)); }
+    .filters select { min-width: 0; width: 100%; }
+    .filters label { flex: 1 1 44%; }
+    .filters .spacer { display: none; }
+    .hint { display: block; }
+    header.top .meta { margin-left: 0; width: 100%; }
+  }
+</style>
+</head>
+<body>
+<header class="top">
+  <h1>数据看板起步页</h1>
+  <span class="meta">数据截至 2026-12-01 18:00 ｜ 来源：示例数据</span>
+</header>
+
+<main class="shell">
+  <div class="kpis" id="kpis" role="group" aria-label="状态筛选"></div>
+
+  <div class="filters">
+    <label><span>区域</span><select id="f-region"><option value="">全部</option></select></label>
+    <label><span>状态</span><select id="f-status"><option value="">全部</option></select></label>
+    <span class="spacer"></span>
+    <button class="btn" id="reset" type="button">清空</button>
+    <button class="btn primary" id="export" type="button">下载筛选结果</button>
+  </div>
+
+  <p class="hint">表格较宽，可在表内左右滑动查看全部列</p>
+
+  <div class="card">
+    <div class="scroll" id="wrap">
+      <table>
+        <thead><tr>
+          <th>编号</th><th>状态</th><th>区域</th><th>责任方</th>
+          <th>说明</th><th class="num">数量</th><th class="num">占比</th><th>更新</th>
+        </tr></thead>
+        <tbody id="rows"></tbody>
+      </table>
+    </div>
+    <div class="empty" id="empty" hidden></div>
+  </div>
+
+  <div class="foot">
+    <span>共 <b id="total">0</b> 条记录</span>
+    <span>筛选后 <b id="shown">0</b> 条</span>
+    <span>占比保留一位小数，合计可能不等于 100%</span>
+    <span>数量为示例值，非真实业务数据</span>
+  </div>
+</main>
+
+<script>
+// —— 数据驱动：内容全部在这里，改版只改数据 ——
+const DATA = [
+  { id: 'A-1042', status: 'ok',   region: '华东', owner: 'A 组', note: '已完成并回读校验', qty: 128, pct: .92, at: '12-01 14:20' },
+  { id: 'A-1041', status: 'warn', region: '华南', owner: 'B 组', note: '等待外部确认，超期 2 天', qty: 64,  pct: .78, at: '12-01 11:05' },
+  { id: 'A-1040', status: 'ok',   region: '华北', owner: 'A 组', note: '已归档', qty: 210, pct: .96, at: '11-30 18:40' },
+  { id: 'A-1039', status: 'bad',  region: '华东', owner: 'C 组', note: '数量与计划不一致，待澄清', qty: 12, pct: .35, at: '11-30 09:12' },
+  { id: 'A-1038', status: 'ok',   region: '西南', owner: 'B 组', note: '分两批完成', qty: 96,  pct: .88, at: '11-29 16:30' },
+  { id: 'A-1037', status: 'warn', region: '华北', owner: 'C 组', note: '排期后移一周', qty: 40,  pct: .66, at: '11-29 10:02' },
+  { id: 'A-1036', status: 'ok',   region: '华南', owner: 'A 组', note: '已完成', qty: 152, pct: .90, at: '11-28 15:45' },
+  { id: 'A-1035', status: 'ok',   region: '西南', owner: 'B 组', note: '已完成', qty: 88,  pct: .84, at: '11-28 09:30' }
+];
+const ST = { ok: ['正常', 'ok'], warn: ['需关注', 'warn'], bad: ['异常', 'bad'] };
+const state = { status: '', region: '' };
+
+const $ = s => document.querySelector(s);
+const fmt = n => n.toLocaleString('zh-CN');
+
+function counts() {
+  const c = { '': DATA.length };
+  for (const k in ST) c[k] = DATA.filter(d => d.status === k).length;
+  return c;
+}
+
+function renderKpis() {
+  const c = counts();
+  // 0 条的状态按钮直接不渲染，不留死按钮
+  const items = [['', '全部记录'], ...Object.entries(ST).map(([k, v]) => [k, v[0]])]
+    .filter(([k]) => k === '' || c[k] > 0);
+  $('#kpis').innerHTML = items.map(([k, label]) => {
+    const n = c[k] || 0;
+    const ref = k === '' ? '全部' : `占总量 ${(n / DATA.length * 100).toFixed(1)}%`;
+    return `<button class="kpi" type="button" data-st="${k}" aria-pressed="${k === state.status}">
+      <span class="k">${label}</span><span class="v">${n}</span><span class="p">${ref}</span></button>`;
+  }).join('');
+  $('#kpis').querySelectorAll('.kpi').forEach(b => b.onclick = () => {
+    state.status = b.dataset.st;
+    $('#f-status').value = state.status;
+    render();
+  });
+}
+
+function matched() {
+  return DATA.filter(d =>
+    (!state.status || d.status === state.status) &&
+    (!state.region || d.region === state.region));
+}
+
+function render() {
+  const rows = matched();
+  const tb = $('#rows'), empty = $('#empty'), wrap = $('#wrap');
+
+  tb.innerHTML = rows.map(d => `<tr>
+      <td class="nw">${d.id}</td>
+      <td><span class="st ${ST[d.status][1]}">${ST[d.status][0]}</span></td>
+      <td>${d.region}</td><td>${d.owner}</td>
+      <td class="wrap">${d.note}</td>
+      <td class="num">${fmt(d.qty)}</td>
+      <td class="num">${(d.pct * 100).toFixed(1)}%</td>
+      <td>${d.at}</td></tr>`).join('');
+
+  tb.closest('table').hidden = rows.length === 0;
+  wrap.hidden = rows.length === 0;
+  empty.hidden = rows.length !== 0;
+  if (!rows.length) {
+    empty.innerHTML = `<b>没有符合条件的记录</b>当前筛选：状态「${state.status ? ST[state.status][0] : '全部'}」· 区域「${state.region || '全部'}」<br>数据截至 2026-12-01 18:00，可点「清空」恢复全部。`;
+  }
+  $('#total').textContent = DATA.length;
+  $('#shown').textContent = rows.length;
+
+  const ex = $('#export');
+  ex.textContent = `下载筛选结果（${rows.length} 个）`;
+  ex.disabled = rows.length === 0;
+
+  // 重渲后同步按钮选中态，焦点留在当前按钮上
+  $('#kpis').querySelectorAll('.kpi').forEach(x => {
+    const on = x.dataset.st === state.status;
+    x.setAttribute('aria-pressed', String(on));
+    if (on) x.focus({ preventScroll: true });
+  });
+}
+
+function init() {
+  const regions = [...new Set(DATA.map(d => d.region))];
+  $('#f-region').innerHTML = `<option value="">全部</option>` +
+    regions.map(r => `<option value="${r}">${r}</option>`).join('');
+  $('#f-status').innerHTML = `<option value="">全部</option>` +
+    Object.entries(ST).filter(([k]) => counts()[k] > 0)
+      .map(([k, v]) => `<option value="${k}">${v[0]}</option>`).join('');
+
+  $('#f-region').onchange = e => { state.region = e.target.value; render(); };
+  $('#f-status').onchange = e => { state.status = e.target.value; render(); };
+  $('#reset').onclick = () => { state.status = ''; state.region = ''; $('#f-region').value = ''; $('#f-status').value = ''; render(); };
+  $('#export').onclick = () => {
+    const rows = matched();
+    const head = ['编号', '状态', '区域', '责任方', '说明', '数量', '占比', '更新'];
+    const csv = [head.join(',')].concat(rows.map(d =>
+      [d.id, ST[d.status][0], d.region, d.owner, `"${d.note}"`, d.qty, d.pct, d.at].join(','))).join('\n');
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(new Blob(['\ufeff' + csv], { type: 'text/csv;charset=utf-8' }));
+    a.download = '筛选结果.csv';
+    a.click();
+    URL.revokeObjectURL(a.href);
+  };
+
+  renderKpis();
+  render();
+}
+init();
+</script>
+</body>
+</html>
