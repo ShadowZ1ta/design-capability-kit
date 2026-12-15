@@ -108,6 +108,36 @@
   --line: #e6dbc9; --accent: #c98b5e; --r: 18px;
 }
 
+/* 9 · 摩卡慕斯暖咖（源自 jnsahaj/tweakcn mocha-mousse, Apache-2.0） */
+[data-theme="mocha-mousse"] {
+  --bg: #f1f0e5; --card: #ffffff; --ink: #56453f; --ink-2: #6c574f; --muted: #8a655a;
+  --line: #e4c7b8; --brand: #a37764; --brand-solid: #8b5e4b; --on-brand: #ffffff;
+  --brand-soft: #e4c7b8; --accent: #baab92; --r: 14px;
+}
+
+/* 10 · 莫兰迪暗色 Catppuccin（源自 jnsahaj/tweakcn catppuccin, Apache-2.0） */
+[data-theme="catppuccin-mocha"] {
+  --bg: #181825; --card: #1e1e2e; --ink: #cdd6f4; --ink-2: #bac2de; --muted: #a6adc8;
+  --line: #313244; --brand: #cba6f7; --brand-solid: #8839ef; --on-brand: #ffffff;
+  --brand-soft: #292c3c; --accent: #89dceb; --ok: #a6e3a1; --warn: #f9e2af; --bad: #f38ba8;
+  --r: 12px;
+}
+
+/* 11 · 泡泡糖元气撞色（源自 jnsahaj/tweakcn bubblegum, Apache-2.0） */
+[data-theme="bubblegum-pop"] {
+  --bg: #f6e6ee; --card: #fdedc9; --ink: #333333; --ink-2: #5b5b5b; --muted: #6e6e6e;
+  --line: #d04f99; --brand: #d04f99; --brand-solid: #b93882; --on-brand: #ffffff;
+  --brand-soft: #f8d8ea; --accent: #8acfd1; --r: 18px;
+}
+
+/* 12 · 复古街机荧光（源自 jnsahaj/tweakcn retro-arcade, Apache-2.0） */
+[data-theme="retro-arcade"] {
+  --bg: #002b36; --card: #073642; --ink: #e2ecec; --ink-2: #b5c7c7; --muted: #93a1a1;
+  --line: #586e75; --brand: #d33682; --brand-solid: #b8256c; --on-brand: #ffffff;
+  --brand-soft: #123c47; --accent: #2aa198; --warn: #cb4b16; --bad: #dc322f;
+  --r: 4px;
+}
+
 /* ============================================================
    工具类（每个页面都该有）
    ============================================================ */

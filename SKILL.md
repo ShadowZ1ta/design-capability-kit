@@ -1,7 +1,7 @@
 ---
 name: design-capability-kit
 description: Use when 做任何前端视觉产出（页面/看板/deck/信息图/图表）。先选风格再设计，守住令牌基线与反 slop 下限，提交前逐屏截图检查。
-version: 1.0.0
+version: 2.0.0
 tags: [design, html, css, ui, visual-qa, style-library]
 ---
 
@@ -15,10 +15,11 @@ tags: [design, html, css, ui, visual-qa, style-library]
 
 接任何新设计任务，第一动作不是写代码，也不是问需求，而是翻风格库：
 
-1. 打开 `styles/styles-catalog.md`，按产出形态定分区：
-   - 可点击的站点 / 落地页 / Dashboard → **网页 20**
+1. 打开 `styles/styles-catalog.md`（共 84 条风格），按产出形态定分区：
+   - 可点击的站点 / 落地页 / Dashboard → **网页 20** / **潮流趋势 10** / **品牌标杆 6**
    - 要翻页的 deck / PPT → **PPT 20**
    - 以数据为主角、能脱离交互独立阅读 → **信息图 20**
+   - 自用/专属配色基线 → **自有 8**（`docs/token-sets.md` 现提供 **12 套**可直接抄的配色 Token）
 2. **挑 3 个候选，配样张图**（`styles/previews/p-<id>.png`）。每个说清：风格名 + 为什么适合这次内容和受众 + 抄哪套色。
 3. 三个方向不要都落在「米白 + 留白 + 一点点缀」；至少一个大胆款。
 4. 把三个方向摆出来，**停下等用户选**。选定前不接功能、不做细节。

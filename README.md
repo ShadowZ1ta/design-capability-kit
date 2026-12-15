@@ -1,6 +1,6 @@
 # Design Capability Kit
 
-给 AI agent 用的前端设计能力包：**68 条可视风格 + 可直接抄的配色令牌 + 一套「看像素」的视觉检查方法 + 能跑的脚本**。
+给 AI agent 用的前端设计能力包：**84 条可视风格（6 大分区） + 12 套可直接抄的配色令牌 + 3 个纯 CSS 微动效配方 + 一套「看像素」的视觉检查方法 + 能跑的脚本**。
 
 不是一个组件库。它解决的是三个更常见的问题：
 
@@ -25,10 +25,10 @@
 | 路径 | 内容 |
 |---|---|
 | `SKILL.md` | **给 agent 的执行清单**，一句话一步，直接照做 |
-| `docs/handbook.md` | 完整手册：铁律、令牌基线、页面分型、动效、视觉检查方法论、坑清单 |
-| `docs/token-sets.md` | 8 套已在真实项目里用过的配色配方 |
-| `styles/styles-catalog.md` | 68 条风格全表（id / 温度 / 名称 / 还原度 / 适用场景） |
-| `styles/previews/` | 68 张 480×320 样张，**挑方向先看图，不要读文字** |
+| `docs/handbook.md` | 完整手册：铁律、令牌基线、页面分型、动效（含 3 个纯 CSS 微动效配方）、视觉检查方法论、坑清单 |
+| `docs/token-sets.md` | 12 套可直接抄的配色配方（8 套实战 + 4 套流行主题） |
+| `styles/styles-catalog.md` | 84 条风格全表（id / 温度 / 名称 / 还原度 / 适用场景） |
+| `styles/previews/` | 84 张 480×320 样张，**挑方向先看图，不要读文字** |
 | `styles/index.html` | 可筛选看板，浏览器直接打开 |
 | `recipes/tokens.css` | 令牌基线 + 8 套配色，直接引入 |
 | `recipes/starter.html` | 数据看板起步页（含筛选、宽表横滑、空态、深色） |
@@ -73,4 +73,10 @@
 
 ## 出处与授权
 
-规则与坑清单来自作者自己的项目返工记录；风格分类参考了公开的设计文献与作品（每条 `ref` 字段标了参照来源）。网页 / PPT / 信息图三区风格条目与「反 AI slop」「三方向初稿」等原则整理自开源项目 [Huashu-Design](https://github.com/alchaincyf/huashu-design)（MIT License，© 2026 alchaincyf），已保留原版权声明，见 `ATTRIBUTION.md`。本仓库其余内容以 MIT 发布，见 `LICENSE`。
+令牌基线、前 8 套自有配色、视觉检查方法论与脚手架来自作者自己的项目返工记录，以 MIT 发布（见 `LICENSE`）。本仓库 v2.0 吸收整合了以下开源项目并完整保留原许可与署名（详情见 `ATTRIBUTION.md`）：
+
+- **[Huashu-Design](https://github.com/alchaincyf/huashu-design)**（MIT，© 2026 alchaincyf 花叔·花生）：网页 / PPT / 信息图三区 60 条风格分类与「反 AI slop」「三方向初稿」原则
+- **[ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)**（MIT）：`liquid-glass`、`claymorphism`、`spatial-vision-ui`、`kinetic-typography`、`y2k-chrome-pop`、`e-ink-paper` 等前沿趋势风格
+- **[awesome-design-md](https://github.com/VoltAgent/awesome-design-md)**（MIT）：PostHog / Arc / Linear / Raycast / Stripe / YSL 6 套品牌 `DESIGN.md` 设计语言
+- **[tweakcn](https://github.com/jnsahaj/tweakcn)**（Apache-2.0）：`mocha-mousse`、`catppuccin-mocha`、`bubblegum-pop`、`retro-arcade` 4 套流行主题配色 Token
+- **[Magic UI](https://github.com/magicuidesign/magicui)**（MIT）：`docs/handbook.md` 中 3 个纯 CSS 微动效配方设计灵感

@@ -2,7 +2,14 @@
 (function () {
   var DATA = (window.STYLES || []).slice();
   var state = { q: '', sec: 'all', temp: 'all' };
-  var SEC_LABEL = { '网页': '网页', 'PPT': 'PPT / deck', '信息图': '信息图', '自有': '自有在用' };
+  var SEC_LABEL = {
+    '网页': '网页',
+    'PPT': 'PPT / deck',
+    '信息图': '信息图',
+    '潮流趋势': '潮流趋势',
+    '品牌标杆': '品牌标杆',
+    '自有': '自有在用'
+  };
   var TEMP_CLS = { '大胆': 't-bold', '中性': 't-mid', '安静': 't-calm' };
 
   function esc(s) {

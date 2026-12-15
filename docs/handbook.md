@@ -251,6 +251,14 @@ styles/
 
 性能红线：禁每粒子 `save/translate/rotate/restore`、禁 per-particle `shadowBlur`、禁全画布 CSS `drop-shadow`、静止后禁持续重绘。约 260 粒子（低配 190，减动 140），按 `hardwareConcurrency`/`deviceMemory` 适配。检查目标：动画期间 ≥55 FPS、p95 帧耗时 ≤20ms、停止后 `raf = 0`。
 
+### 5.3 3 个纯 CSS 时尚微动效配方（参考 `magicuidesign/magicui`，MIT）
+
+以下 3 个纯 CSS 动效均不依赖外部 JS 动效库，且必须与 `@media (prefers-reduced-motion: reduce)` 联动降级：
+
+1. **流光描边卡（Border Beam）**：用双层背景 `background: linear-gradient(var(--card), var(--card)) padding-box, conic-gradient(from var(--angle), transparent 72%, var(--brand) 90%, transparent) border-box` 配合 `1px solid transparent` 与 `@property --angle` 慢速旋转（`6s linear infinite`），仅用于全页 1 张核心聚焦卡。
+2. **扫光 CTA 按钮（Shimmer Button）**：按钮内 `::after` 放一条倾斜高光带 `linear-gradient(110deg, transparent 35%, rgba(255,255,255,.35) 50%, transparent 65%)`，仅在 `:hover` 时 `translateX(-120%) → translateX(120%)` 一次性扫过（`450ms ease-out`），不无限循环抢视觉焦点。
+3. **Bento 悬浮微抬（Bento Lift Card）**：卡片交互态仅做 `transform: translateY(-4px)` + 描边提亮（`220ms cubic-bezier(.22,1,.36,1)`），禁用全卡缩放或重阴影重绘。
+
 ---
 
 ## 6. 技术执行层：模型权重里的前端写法大量已过时

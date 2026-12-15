@@ -1,4 +1,4 @@
-# 风格总目录（68 条）
+# 风格总目录（84 条）
 
 由 `styles-source.json` 生成，改源数据后重跑 `scripts/build_styles.py` 即可，勿手改本文件。
 
@@ -79,6 +79,32 @@
 | `bookcraft-data` | 安静 | 书籍级信息排印 | Bookcraft Data | 80% | 长篇数据报告、需要被当作出版物收藏的年报、图文混排的深度内容 |
 | `scientific-figure-plate` | 安静 | 科学期刊图版 | Scientific Figure Plate | 96% | 研究结论、方法对比、需要同行审阅质感的严谨数据、多子图组合 |
 | `swiss-grid-report` | 安静 | 瑞士网格年报 | Swiss Grid Report | 97% | 企业年报、机构报告、需要长期沿用一套版式的系列文档 |
+
+## 潮流趋势（2026 前沿与配色）（10）
+
+| id | 温度 | 名称 | English | 还原度 | 最适合 |
+|---|---|---|---|---|---|
+| `liquid-glass` | 大胆 | Apple 液态玻璃 | Liquid Glass | 78% | 旗舰产品发布页、多媒体播放器、创意工具栏、现代 OS 风格控制面板 |
+| `claymorphism` | 大胆 | 软弹 3D 黏土拟态 | Claymorphism | 88% | 消费级 AI 玩具、语言学习 App、宠物/健康打卡页、Z 世代趣味产品 |
+| `spatial-vision-ui` | 中性 | VisionOS 空间悬浮层 | Spatial Vision UI | 82% | 沉浸式工作台、空间计算概念展示、AI 多模态交互面板、媒体库 |
+| `kinetic-typography` | 大胆 | 动感巨字海报 | Kinetic Typography | 94% | 品牌发布首屏、创意机构官网、AI 能力宣言页、活动主视觉 |
+| `y2k-chrome-pop` | 大胆 | 千禧液态金属波普 | Y2K Chrome Pop | 80% | 潮流音乐节、二次元/虚拟偶像企划、潮玩电商、年轻向互动页 |
+| `e-ink-paper` | 安静 | 电子墨水纸感阅读 | E-Ink Paper | 96% | 长篇技术专栏、读书笔记站、极简待办与写作工具、知识库阅读端 |
+| `mocha-mousse` | 安静 | 摩卡慕斯暖咖 | Mocha Mousse | 98% | 咖啡/生活方式品牌页、手账博客、轻奢文创电商、温暖个人主页 |
+| `catppuccin-mocha` | 中性 | 莫兰迪暗色 Catppuccin | Catppuccin Mocha | 98% | 开发者工具控制台、终端文档、夜间代码演示、个人技术站 |
+| `bubblegum-pop` | 大胆 | 泡泡糖元气撞色 | Bubblegum Pop | 96% | 二次元活动页、甜品/盲盒展示、趣味卡片集、轻快个人站点 |
+| `retro-arcade` | 大胆 | 复古街机荧光 | Retro Arcade | 95% | 独立游戏展示、编程挑战榜单、极客玩具页、暗色趣味面板 |
+
+## 品牌标杆（DESIGN.md）（6）
+
+| id | 温度 | 名称 | English | 还原度 | 最适合 |
+|---|---|---|---|---|---|
+| `brand-posthog` | 大胆 | PostHog 手绘涂鸦极客风 | Brand · PostHog | 92% | 开发者工具官网、开源项目文档、带吉祥物的幽默技术博客 |
+| `brand-arc` | 大胆 | Arc 灵动拼色画布 | Brand · Arc | 90% | 浏览器/效率新品发布、创意工具落地页、年轻化软件官网 |
+| `brand-linear` | 中性 | Linear 极致暗色微光 | Brand · Linear | 96% | 现代 SaaS 工具官网、工程研发平台、AI Agent 控制台、高质量暗色产品页 |
+| `brand-raycast` | 大胆 | Raycast 猩红暗黑效率台 | Brand · Raycast | 95% | 命令行/启动器工具、快捷键面板、极客桌面软件发布页 |
+| `brand-stripe` | 中性 | Stripe 流体斜切金融美学 | Brand · Stripe | 92% | 支付/金融基础设施、API 开发者平台、数据可信度要求极高的企业落地页 |
+| `brand-ysl-editorial` | 安静 | YSL 高定极简黑白 | Brand · YSL Editorial | 98% | 高定品牌画册、极简作品集、摄影/建筑展陈页、零装饰产品说明书 |
 
 ## 自有（在用配色）（8）
 

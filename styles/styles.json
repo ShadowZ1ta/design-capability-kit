@@ -1875,5 +1875,485 @@
       ],
       "mode": "dark"
     }
+  },
+  {
+    "id": "liquid-glass",
+    "sec": "潮流趋势",
+    "temp": "大胆",
+    "cn": "Apple 液态玻璃",
+    "en": "Liquid Glass",
+    "fid": "78%",
+    "dna": "深海冷暗底 #070B14 或高饱和柔焦壁纸底 + 多层通透胶囊 rgba(255,255,255,.12) + 强 backdrop-filter: blur(24px) saturate(160%) + 顶部 1px 亮白高光描边与微弱虹彩折射边。",
+    "impl": "纯 CSS 用 backdrop-filter + 线性渐变内描边 + 胶囊圆角 999px 实现 78%；动态物理光学折射与形变需降级为静态多层渐变高光。数据长表格禁止铺设玻璃模糊。",
+    "fit": "旗舰产品发布页、多媒体播放器、创意工具栏、现代 OS 风格控制面板",
+    "font": "SF Pro Display / PingFang SC / Inter",
+    "ref": "Apple WWDC Liquid Glass / nextlevelbuilder/ui-ux-pro-max-skill (MIT)",
+    "hex": [
+      "#070B14",
+      "#F8FAFC",
+      "#38BDF8",
+      "#A78BFA"
+    ],
+    "preview": {
+      "motif": "bento",
+      "font": "sans",
+      "pal": [
+        "#070B14",
+        "#F8FAFC",
+        "#38BDF8",
+        "#A78BFA"
+      ],
+      "mode": "dark"
+    }
+  },
+  {
+    "id": "claymorphism",
+    "sec": "潮流趋势",
+    "temp": "大胆",
+    "cn": "软弹 3D 黏土拟态",
+    "en": "Claymorphism",
+    "fid": "88%",
+    "dna": "柔和粉彩底 #F5F0FF + 超大圆角 24–32px + 外投柔影与双层反向内阴影（左上亮白高光 inset + 右下深色立体阴影 inset），控件像充气软糖般立体可捏。",
+    "impl": "纯 CSS 双层 box-shadow（outer shadow + inset highlight + inset depth）即可还原 88%；禁止在密集表格或 B 类工具栏中滥用，避免屏幕臃肿。",
+    "fit": "消费级 AI 玩具、语言学习 App、宠物/健康打卡页、Z 世代趣味产品",
+    "font": "Avenir Next Rounded / PingFang SC",
+    "ref": "nextlevelbuilder/ui-ux-pro-max-skill (MIT)",
+    "hex": [
+      "#F3EEFF",
+      "#271F3D",
+      "#FF6B8B",
+      "#6C5CE7"
+    ],
+    "preview": {
+      "motif": "candy",
+      "font": "round",
+      "pal": [
+        "#F3EEFF",
+        "#271F3D",
+        "#FF6B8B",
+        "#6C5CE7"
+      ],
+      "mode": "light"
+    }
+  },
+  {
+    "id": "spatial-vision-ui",
+    "sec": "潮流趋势",
+    "temp": "中性",
+    "cn": "VisionOS 空间悬浮层",
+    "en": "Spatial Vision UI",
+    "fid": "82%",
+    "dna": "中灰半透磨砂窗口 rgba(28,32,40,.65) + 极细 1px 亮白半透框 + 悬浮左侧垂直胶囊导航条 + 柔和深度 Z 轴层级阴影，强调无边界空间呼吸感。",
+    "impl": "纯 CSS Grid + backdrop-filter: blur(28px) + 悬浮胶囊导航实现；视差头动追踪在静态页降级为 hover 微缩放。",
+    "fit": "沉浸式工作台、空间计算概念展示、AI 多模态交互面板、媒体库",
+    "font": "SF Pro / Inter / PingFang SC",
+    "ref": "Apple visionOS / nextlevelbuilder/ui-ux-pro-max-skill (MIT)",
+    "hex": [
+      "#11151D",
+      "#F1F5F9",
+      "#60A5FA",
+      "#E2E8F0"
+    ],
+    "preview": {
+      "motif": "bento",
+      "font": "sans",
+      "pal": [
+        "#11151D",
+        "#F1F5F9",
+        "#60A5FA",
+        "#CBD5E1"
+      ],
+      "mode": "dark"
+    }
+  },
+  {
+    "id": "kinetic-typography",
+    "sec": "潮流趋势",
+    "temp": "大胆",
+    "cn": "动感巨字海报",
+    "en": "Kinetic Typography",
+    "fid": "94%",
+    "dna": "纯黑 #0A0A0A 或极亮高对比底 + 超大字号 clamp(3rem, 8vw, 7rem) 紧字距排版 + 错位双行跑马灯 + 高饱和单点强调色 #D9FF00，文字本身即唯一主角。",
+    "impl": "纯 CSS clamp() + transform translateX 关键帧跑马灯（配 prefers-reduced-motion 降级静止）即可 94% 还原，零图片依赖。",
+    "fit": "品牌发布首屏、创意机构官网、AI 能力宣言页、活动主视觉",
+    "font": "Space Grotesk / Impact / PingFang SC",
+    "ref": "nextlevelbuilder/ui-ux-pro-max-skill (MIT)",
+    "hex": [
+      "#0A0A0A",
+      "#FAFAFA",
+      "#D9FF00",
+      "#FF4D00"
+    ],
+    "preview": {
+      "motif": "poster",
+      "font": "geo",
+      "pal": [
+        "#0A0A0A",
+        "#FAFAFA",
+        "#D9FF00",
+        "#FF4D00"
+      ],
+      "mode": "dark"
+    }
+  },
+  {
+    "id": "y2k-chrome-pop",
+    "sec": "潮流趋势",
+    "temp": "大胆",
+    "cn": "千禧液态金属波普",
+    "en": "Y2K Chrome Pop",
+    "fid": "80%",
+    "dna": "暗银/太空灰底 #121218 配液态银铬渐变条 + 荧光粉 #FF3EB5 与电光青 #00F0FF 撞色 + 四角星/像素贴纸装饰 + 胶囊圆角与硬黑边混搭。",
+    "impl": "纯 CSS linear-gradient 多停靠点金属反光 + SVG 四角星点缀实现 80%；复杂 3D 液态金属雕塑需生图或降级为高光胶囊按钮。",
+    "fit": "潮流音乐节、二次元/虚拟偶像企划、潮玩电商、年轻向互动页",
+    "font": "Syne / Futura / PingFang SC",
+    "ref": "nextlevelbuilder/ui-ux-pro-max-skill (MIT)",
+    "hex": [
+      "#121218",
+      "#F8FAFC",
+      "#FF3EB5",
+      "#00F0FF"
+    ],
+    "preview": {
+      "motif": "memphis",
+      "font": "geo",
+      "pal": [
+        "#121218",
+        "#F8FAFC",
+        "#FF3EB5",
+        "#00F0FF"
+      ],
+      "mode": "dark"
+    }
+  },
+  {
+    "id": "e-ink-paper",
+    "sec": "潮流趋势",
+    "temp": "安静",
+    "cn": "电子墨水纸感阅读",
+    "en": "E-Ink Paper",
+    "fid": "96%",
+    "dna": "暖灰墨水纸底 #ECEAE4 + 高可读纯墨黑 #181816 + 零彩色渐变 + 1px 细黑分割线 + 零动画或瞬间切换（模拟水墨屏刷新节奏）。",
+    "impl": "纯 CSS 即可 96% 还原：禁用阴影与渐变动效，严格限制单栏 65ch 最佳阅读行宽与衬线/黑体混排。",
+    "fit": "长篇技术专栏、读书笔记站、极简待办与写作工具、知识库阅读端",
+    "font": "Source Han Serif SC / Georgia / PingFang SC",
+    "ref": "nextlevelbuilder/ui-ux-pro-max-skill (MIT)",
+    "hex": [
+      "#ECEAE4",
+      "#181816",
+      "#4A4A44",
+      "#D5D2CA"
+    ],
+    "preview": {
+      "motif": "warm",
+      "font": "serif",
+      "pal": [
+        "#ECEAE4",
+        "#181816",
+        "#4A4A44",
+        "#D5D2CA"
+      ],
+      "mode": "light"
+    }
+  },
+  {
+    "id": "mocha-mousse",
+    "sec": "潮流趋势",
+    "temp": "安静",
+    "cn": "摩卡慕斯暖咖",
+    "en": "Mocha Mousse",
+    "fid": "98%",
+    "dna": "奶霜米白底 #F1F0E5 + 深焙可可文字 #56453F + 摩卡慕斯主色 #A37764 + 燕麦灰褐 #BAAB92 与柔杏高亮 #E4C7B8，低饱和暖调极其耐看。",
+    "impl": "纯 CSS 变量 1:1 还原（已内置 recipes/tokens.css [data-theme=\"mocha-mousse\"]），直接套用即可。",
+    "fit": "咖啡/生活方式品牌页、手账博客、轻奢文创电商、温暖个人主页",
+    "font": "DM Sans / Source Han Serif SC / PingFang SC",
+    "ref": "jnsahaj/tweakcn mocha-mousse preset (Apache-2.0)",
+    "hex": [
+      "#F1F0E5",
+      "#56453F",
+      "#A37764",
+      "#E4C7B8"
+    ],
+    "preview": {
+      "motif": "warm",
+      "font": "serif",
+      "pal": [
+        "#F1F0E5",
+        "#56453F",
+        "#A37764",
+        "#BAAB92"
+      ],
+      "mode": "light"
+    }
+  },
+  {
+    "id": "catppuccin-mocha",
+    "sec": "潮流趋势",
+    "temp": "中性",
+    "cn": "莫兰迪暗色 Catppuccin",
+    "en": "Catppuccin Mocha",
+    "fid": "98%",
+    "dna": "柔夜紫灰底 #181825 + 卡片 #1E1E2E + 薰衣草紫主色 #CBA6F7 + 冰青高亮 #89DCEB + 柔白正文 #CDD6F4，告别刺眼纯黑纯白。",
+    "impl": "纯 CSS 变量 1:1 还原（已内置 recipes/tokens.css [data-theme=\"catppuccin-mocha\"]），深色模式天然护眼。",
+    "fit": "开发者工具控制台、终端文档、夜间代码演示、个人技术站",
+    "font": "JetBrains Mono / Inter / PingFang SC",
+    "ref": "jnsahaj/tweakcn catppuccin preset (Apache-2.0)",
+    "hex": [
+      "#181825",
+      "#CDD6F4",
+      "#CBA6F7",
+      "#89DCEB"
+    ],
+    "preview": {
+      "motif": "terminal",
+      "font": "mono",
+      "pal": [
+        "#181825",
+        "#CDD6F4",
+        "#CBA6F7",
+        "#89DCEB"
+      ],
+      "mode": "dark"
+    }
+  },
+  {
+    "id": "bubblegum-pop",
+    "sec": "潮流趋势",
+    "temp": "大胆",
+    "cn": "泡泡糖元气撞色",
+    "en": "Bubblegum Pop",
+    "fid": "96%",
+    "dna": "草莓奶昔粉底 #F6E6EE + 奶油黄卡 #FDEDC9 + 莓果粉主色 #D04F99 + 薄荷青辅助 #8ACFD1 + 粉红描边边框，高糖元气感。",
+    "impl": "纯 CSS 变量 1:1 还原（已内置 recipes/tokens.css [data-theme=\"bubblegum-pop\"]），注意深灰正文 #5B5B5B 保可读性。",
+    "fit": "二次元活动页、甜品/盲盒展示、趣味卡片集、轻快个人站点",
+    "font": "Avenir Next Rounded / PingFang SC",
+    "ref": "jnsahaj/tweakcn bubblegum preset (Apache-2.0)",
+    "hex": [
+      "#F6E6EE",
+      "#5B5B5B",
+      "#D04F99",
+      "#8ACFD1"
+    ],
+    "preview": {
+      "motif": "candy",
+      "font": "round",
+      "pal": [
+        "#F6E6EE",
+        "#333333",
+        "#D04F99",
+        "#8ACFD1"
+      ],
+      "mode": "light"
+    }
+  },
+  {
+    "id": "retro-arcade",
+    "sec": "潮流趋势",
+    "temp": "大胆",
+    "cn": "复古街机荧光",
+    "en": "Retro Arcade",
+    "fid": "95%",
+    "dna": "深青蓝暗底 #002B36 + 卡片 #073642 + 街机品红主色 #D33682 + 霓虹青 #2AA198 + 焦糖橙 #CB4B16，4px 锐利方角与等宽字体。",
+    "impl": "纯 CSS 变量 1:1 还原（已内置 recipes/tokens.css [data-theme=\"retro-arcade\"]），正文用浅青灰 #DCE7E7 保深底高对比。",
+    "fit": "独立游戏展示、编程挑战榜单、极客玩具页、暗色趣味面板",
+    "font": "Space Mono / Outfit / PingFang SC",
+    "ref": "jnsahaj/tweakcn retro-arcade preset (Apache-2.0)",
+    "hex": [
+      "#002B36",
+      "#E2ECEC",
+      "#D33682",
+      "#2AA198"
+    ],
+    "preview": {
+      "motif": "pixel",
+      "font": "mono",
+      "pal": [
+        "#002B36",
+        "#E2ECEC",
+        "#D33682",
+        "#2AA198"
+      ],
+      "mode": "dark"
+    }
+  },
+  {
+    "id": "brand-posthog",
+    "sec": "品牌标杆",
+    "temp": "大胆",
+    "cn": "PostHog 手绘涂鸦极客风",
+    "en": "Brand · PostHog",
+    "fid": "92%",
+    "dna": "暖奶油画布 #F3F1E8 + 橄榄炭黑标题 #23251D + 橄榄灰正文 #4D4F46 + 饱和琥珀黄唯一主按钮 #F7A501 + 4–6px 细边框白卡配手绘角色边注。",
+    "impl": "纯 CSS 即可还原 92% 版式与配色；手绘吉祥物插画需配合真实插画/PNG 精灵图，禁 SVG 简笔画替代。",
+    "fit": "开发者工具官网、开源项目文档、带吉祥物的幽默技术博客",
+    "font": "IBM Plex Sans / PingFang SC / JetBrains Mono",
+    "ref": "PostHog / VoltAgent/awesome-design-md (MIT)",
+    "hex": [
+      "#F3F1E8",
+      "#23251D",
+      "#F7A501",
+      "#4D4F46"
+    ],
+    "preview": {
+      "motif": "neobrutal",
+      "font": "sans",
+      "pal": [
+        "#F3F1E8",
+        "#23251D",
+        "#F7A501",
+        "#BFC1B7"
+      ],
+      "mode": "light"
+    }
+  },
+  {
+    "id": "brand-arc",
+    "sec": "品牌标杆",
+    "temp": "大胆",
+    "cn": "Arc 灵动拼色画布",
+    "en": "Brand · Arc",
+    "fid": "90%",
+    "dna": "极净纯白底 #FFFFFF + 墨黑主按钮 #0B0B0B + 浅灰轨道条 #F7F7F7 与 1px 细线 #E3E3E3 撑起呼吸感，再用高饱和电光蓝/珊瑚粉渐变色框展示产品界面。",
+    "impl": "纯 CSS 极简黑白骨架 + 柔角画布框实现 90%；内嵌产品截图优先使用真实窗口录屏或高清截图。",
+    "fit": "浏览器/效率新品发布、创意工具落地页、年轻化软件官网",
+    "font": "Inter / SF Pro / PingFang SC",
+    "ref": "Arc Browser / VoltAgent/awesome-design-md (MIT)",
+    "hex": [
+      "#FFFFFF",
+      "#0B0B0B",
+      "#2F6BFF",
+      "#FF5E7E"
+    ],
+    "preview": {
+      "motif": "gradient",
+      "font": "sans",
+      "pal": [
+        "#FFFFFF",
+        "#0B0B0B",
+        "#2F6BFF",
+        "#FF5E7E"
+      ],
+      "mode": "light"
+    }
+  },
+  {
+    "id": "brand-linear",
+    "sec": "品牌标杆",
+    "temp": "中性",
+    "cn": "Linear 极致暗色微光",
+    "en": "Brand · Linear",
+    "fid": "96%",
+    "dna": "近乎纯黑底 #010102 + 炭黑面板 #0F1011/#141516 + 极细 1px 暗框 + 唯一薰衣草蓝紫强调 #5E6AD2（仅用于聚焦环与主 CTA，绝不泛滥装饰），字距微收。",
+    "impl": "纯 CSS 即可 96% 还原精髓：严格控制彩色元素面积 <5%，靠 3 档极暗灰阶与排版节奏出高级感。",
+    "fit": "现代 SaaS 工具官网、工程研发平台、AI Agent 控制台、高质量暗色产品页",
+    "font": "Inter / SF Pro Display / PingFang SC",
+    "ref": "Linear / VoltAgent/awesome-design-md (MIT)",
+    "hex": [
+      "#010102",
+      "#F7F8F8",
+      "#5E6AD2",
+      "#0F1011"
+    ],
+    "preview": {
+      "motif": "glow",
+      "font": "sans",
+      "pal": [
+        "#010102",
+        "#F7F8F8",
+        "#5E6AD2",
+        "#828FFF"
+      ],
+      "mode": "dark"
+    }
+  },
+  {
+    "id": "brand-raycast",
+    "sec": "品牌标杆",
+    "temp": "大胆",
+    "cn": "Raycast 猩红暗黑效率台",
+    "en": "Brand · Raycast",
+    "fid": "95%",
+    "dna": "极暗黑阶 #07080A → #0D0D0D → #101111 + 1px 细线 #242728 + 6–10px 紧致圆角 + 顶部标志性猩红斜纹高光 #FF6363 + 纯白胶囊 CTA 按钮 #FFFFFF。",
+    "impl": "纯 CSS 即可 95% 还原命令面板（Command Palette）网格与快捷键胶囊；避免滥用霓虹发光，保留锐利边缘。",
+    "fit": "命令行/启动器工具、快捷键面板、极客桌面软件发布页",
+    "font": "Inter / JetBrains Mono / PingFang SC",
+    "ref": "Raycast / VoltAgent/awesome-design-md (MIT)",
+    "hex": [
+      "#07080A",
+      "#F4F4F6",
+      "#FF6363",
+      "#242728"
+    ],
+    "preview": {
+      "motif": "terminal",
+      "font": "sans",
+      "pal": [
+        "#07080A",
+        "#F4F4F6",
+        "#FF6363",
+        "#242728"
+      ],
+      "mode": "dark"
+    }
+  },
+  {
+    "id": "brand-stripe",
+    "sec": "品牌标杆",
+    "temp": "中性",
+    "cn": "Stripe 流体斜切金融美学",
+    "en": "Brand · Stripe",
+    "fid": "92%",
+    "dna": "近白干净卡片底 + 深海藏青正文 #0D253D + 电光靛蓝主色 #533AFD + 顶部标志性斜切极光彩带 + 金融数字强制 tabular-nums 等宽对齐。",
+    "impl": "纯 CSS clip-path 斜切容器 + mesh gradient 仅限顶部 1/3 区域即可还原 92%，正文数据卡严禁铺设渐变。",
+    "fit": "支付/金融基础设施、API 开发者平台、数据可信度要求极高的企业落地页",
+    "font": "Inter / Söhne fallback / PingFang SC",
+    "ref": "Stripe / VoltAgent/awesome-design-md (MIT)",
+    "hex": [
+      "#FFFFFF",
+      "#0D253D",
+      "#533AFD",
+      "#00D4FF"
+    ],
+    "preview": {
+      "motif": "gradient",
+      "font": "sans",
+      "pal": [
+        "#FFFFFF",
+        "#0D253D",
+        "#533AFD",
+        "#00D4FF"
+      ],
+      "mode": "light"
+    }
+  },
+  {
+    "id": "brand-ysl-editorial",
+    "sec": "品牌标杆",
+    "temp": "安静",
+    "cn": "YSL 高定极简黑白",
+    "en": "Brand · YSL Editorial",
+    "fid": "98%",
+    "dna": "纯白 #FFFFFF 与浅灰礼盒底 #F8F7F5 + 纯黑 #000000 + 次级灰 #999999 + 0px 锐利直角 + 12px 极小克制正文与巨幅留白。",
+    "impl": "纯 CSS 即可 98% 还原：严格 0px 圆角、禁用阴影与渐变，所有高级感完全来自摄影/产品主体比例与留白。",
+    "fit": "高定品牌画册、极简作品集、摄影/建筑展陈页、零装饰产品说明书",
+    "font": "Helvetica / Source Han Serif SC / PingFang SC",
+    "ref": "YSL / VoltAgent/awesome-design-md (MIT)",
+    "hex": [
+      "#FFFFFF",
+      "#000000",
+      "#999999",
+      "#F8F7F5"
+    ],
+    "preview": {
+      "motif": "gallery",
+      "font": "sans",
+      "pal": [
+        "#FFFFFF",
+        "#000000",
+        "#141414",
+        "#F8F7F5"
+      ],
+      "mode": "light"
+    }
   }
 ]

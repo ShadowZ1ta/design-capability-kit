@@ -547,6 +547,9 @@ def _char_data_uri():
 
 
 def shoot(it, cfg, scale=2):
+    import shutil
+    import tempfile
+    from pathlib import Path
     os.makedirs(OUT, exist_ok=True)
     tmp = os.path.join(OUT, "_tmp.html")
     if cfg.get("motif") == "sticker" and not cfg.get("char"):
@@ -554,12 +557,19 @@ def shoot(it, cfg, scale=2):
     with open(tmp, "w", encoding="utf-8") as f:
         f.write(build_html(it, cfg))
     png = os.path.join(OUT, f"p-{it['id']}.png")
-    subprocess.run([CH, "--headless=new", "--hide-scrollbars", "--disable-gpu",
-                    f"--force-device-scale-factor={scale}",
-                    f"--window-size={W},{H}", f"--screenshot={png}",
-                    "--virtual-time-budget=1200", "--default-background-color=00000000",
-                    f"file://{tmp}"], capture_output=True, timeout=30)
-    os.remove(tmp)
+    prof = tempfile.mkdtemp(prefix="preview-edge-")
+    try:
+        subprocess.run([CH, "--headless=new", "--no-sandbox", "--hide-scrollbars", "--disable-gpu",
+                        "--no-first-run", "--no-default-browser-check",
+                        f"--user-data-dir={prof}",
+                        f"--force-device-scale-factor={scale}",
+                        f"--window-size={W},{H}", f"--screenshot={png}",
+                        "--virtual-time-budget=1200", "--default-background-color=00000000",
+                        Path(tmp).as_uri()], capture_output=True, timeout=30)
+    finally:
+        shutil.rmtree(prof, ignore_errors=True)
+        if os.path.exists(tmp):
+            os.remove(tmp)
     return png
 
 
@@ -588,7 +598,10 @@ def main():
         shoot(it, cfg)
         made += 1
         print("·", it["id"], cfg["motif"], cfg["mode"], cfg["pal"][2], flush=True)
-    json.dump(doc, open(SRC, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+
+    with open(SRC, "w", encoding="utf-8") as f:
+        json.dump(doc, f, ensure_ascii=False, indent=2)
+        f.write("\n")
     print(f"完成：配置 {len(doc['styles'])} 条，本次出图 {made} 张")
 
 
