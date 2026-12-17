@@ -1877,6 +1877,37 @@
     }
   },
   {
+    "id": "blue-glass-workbench",
+    "sec": "自有",
+    "temp": "中性",
+    "cn": "蓝色玻璃工作台",
+    "en": "Blue Glass Workbench",
+    "fid": "在用",
+    "dna": "浅冰蓝底 #eaf1fb（页面渐变 135deg #eff5ff→#e7effb 58%→#f3f7fd）+ 墨 #142e4d / 次 #284867 / 弱 #49627e、标题 #102c4d；唯一主色 #1756c9（hover #164ca9 / active #134bb5 / soft #edf4ff）；线 #d6e2f1；白卡 12px 圆角 + 0 3px 12px #193b6709；状态 ok #126b4b / warn #875500 / bad #b42335。玻璃只在侧栏与浮层：rgba(250,253,255,.92) + 1px #d0dff4 + 圆角 16 + backdrop-filter:blur(12px)。首张 KPI 卡整块 #1756c9 配白字。",
+    "impl": "玻璃只做三类表面（左侧导航栏、筛选条、弹层），正文卡片与表格永远实底白 #fff；表格首列吸顶 + 表头 #edf3fb、斑马 #f4f8fe、hover #edf4ff；190px 窄左栏 + 44px 点击区；数字 tabular-nums；只有浅色一档，不设深色皮肤；backdrop-filter 配不支持时的实底回退 + prefers-reduced-motion。对比度实测：墨/底 12.09:1、弱/白 6.30:1、白/主色 6.54:1。",
+    "fit": "B 类数据面板/看板：浅冰蓝底，玻璃只做侧栏与浮层，正文实底",
+    "font": "标准栈",
+    "ref": "自有项目（在用）：浅色蓝玻璃数据工作台，2026-12 定稿",
+    "hex": [
+      "#eaf1fb",
+      "#1756c9",
+      "#142e4d",
+      "#d6e2f1",
+      "#b42335"
+    ],
+    "preview": {
+      "motif": "dashboard",
+      "font": "sans",
+      "pal": [
+        "#EAF1FB",
+        "#142E4D",
+        "#1756C9",
+        "#B42335"
+      ],
+      "mode": "light"
+    }
+  },
+  {
     "id": "liquid-glass",
     "sec": "潮流趋势",
     "temp": "大胆",

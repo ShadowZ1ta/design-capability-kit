@@ -102,6 +102,14 @@
   --line: rgba(255,255,255,.08); --blur: blur(18px);
 }
 
+/* 13 · 蓝色玻璃工作台（B 类看板；玻璃只做侧栏/筛选/浮层，正文实底） */
+[data-theme="blue-glass"] {
+  --bg: #eaf1fb; --card: #fff; --ink: #142e4d; --ink-2: #284867; --muted: #49627e;
+  --line: #d6e2f1; --brand: #1756c9; --brand-solid: #164ca9; --on-brand: #ffffff;
+  --brand-soft: #edf4ff; --ok: #126b4b; --warn: #875500; --bad: #b42335;
+  --rail: rgba(250,253,255,.92); --rail-line: #d0dff4; --blur: blur(12px); --r: 12px;
+}
+
 /* 8 · 手帐插画（C 类内容长页；实拍先转插画再入页） */
 [data-theme="handbook"] {
   --bg: #fbf6ee; --card: #fffdf7; --ink: #3a3226; --ink-2: #6b6152;

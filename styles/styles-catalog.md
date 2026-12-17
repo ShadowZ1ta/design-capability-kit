@@ -1,4 +1,4 @@
-# 风格总目录（84 条）
+# 风格总目录（85 条）
 
 由 `styles-source.json` 生成，改源数据后重跑 `scripts/build_styles.py` 即可，勿手改本文件。
 
@@ -106,7 +106,7 @@
 | `brand-stripe` | 中性 | Stripe 流体斜切金融美学 | Brand · Stripe | 92% | 支付/金融基础设施、API 开发者平台、数据可信度要求极高的企业落地页 |
 | `brand-ysl-editorial` | 安静 | YSL 高定极简黑白 | Brand · YSL Editorial | 98% | 高定品牌画册、极简作品集、摄影/建筑展陈页、零装饰产品说明书 |
 
-## 自有（在用配色）（8）
+## 自有（在用配色）（9）
 
 | id | 温度 | 名称 | English | 还原度 | 最适合 |
 |---|---|---|---|---|---|
@@ -118,3 +118,4 @@
 | `soft-ui-neumorphism` | 中性 | 新拟物 Soft UI | Soft UI Neumorphism | 手法 | 「好按」的操作型界面：调参、开关、拨盘、计数器（不做整站底色） |
 | `handbook-illustration` | 中性 | 手帐插画入页 | Handbook Illustration Page | 手法 | 菜谱、旅行、生活记录类内容页；需要「暖、非官方」调性 |
 | `glassmorphism-panel` | 中性 | 玻璃拟态面板 | Glassmorphism Panel | 手法 | 让后台「好看」的氛围层：顶部概览卡、悬浮工具条、首屏 hero 卡 |
+| `blue-glass-workbench` | 中性 | 蓝色玻璃工作台 | Blue Glass Workbench | 在用 | B 类数据面板/看板：浅冰蓝底，玻璃只做侧栏与浮层，正文实底 |
