@@ -41,7 +41,7 @@ SOFTWARE.
 
 ### 2. ui-ux-pro-max-skill（2026 前沿材质与趋势风格）
 - **项目地址**：https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
-- **使用范围**：`styles/styles-source.json`「潮流趋势」分区中 6 条前沿设计风格（`liquid-glass`、`claymorphism`、`spatial-vision-ui`、`kinetic-typography`、`y2k-chrome-pop`、`e-ink-paper`）的分类、视觉特征与实现要点。
+- **使用范围**：`styles/styles-source.json`「潮流趋势」分区中 8 条前沿设计风格（`liquid-glass`、`claymorphism`、`spatial-vision-ui`、`kinetic-typography`、`y2k-chrome-pop`、`e-ink-paper`、`organic-biophilic`、`academia-scholarly`）的分类、视觉特征与实现要点。
 - **许可协议**：**MIT License**
 
 ### 3. awesome-design-md（顶级品牌 DESIGN.md 视觉语言）
@@ -63,7 +63,7 @@ SOFTWARE.
 - **参考来源**：
   - **Codrops Demos Hub**（https://github.com/codrops，MIT）：`SeamTransitions` / `LookbookHoverEffects` / `InlineHoverReveals` 动效与接缝交互思路；
   - **Variant / Made with Readymag / Framer Gallery / 21st.dev / Mobbin**：公开页面视觉风格、交互锚点、Agent 工作流与生产界面密度模式的文字抽象总结（注：Variant 已公告 2027-01-01 下线并转向 Gestalt）。
-- **使用范围**：`styles/styles-source.json` 新增的 8 条风格（`retro-hardware-industrial`、`editorial-collage-zine`、`quiet-luxury-b2b-serif`、`japanese-archival-journal`、`diegetic-tactile-world`、`dark-shader-editorial`、`ai-agent-workspace`、`production-saas-clarity`）及 `recipes/tokens.css` 13–15 号主题令牌；不含任何第三方截图、商标或复制源码。
+- **使用范围**：`styles/styles-source.json` 新增的 8 条风格（`retro-hardware-industrial`、`editorial-collage-zine`、`quiet-luxury-b2b-serif`、`japanese-archival-journal`、`diegetic-tactile-world`、`dark-shader-editorial`、`ai-agent-workspace`、`production-saas-clarity`）及 `recipes/tokens.css` 20–22 号主题令牌；不含任何第三方截图、商标或复制源码。
 
 ---
 

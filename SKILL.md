@@ -15,16 +15,16 @@ tags: [design, html, css, ui, visual-qa, style-library]
 
 接任何新设计任务，第一动作不是写代码，也不是问需求，而是翻风格库：
 
-1. 打开 `styles/styles-catalog.md`（共 84 条风格），按产出形态定分区：
-   - 可点击的站点 / 落地页 / Dashboard → **网页 20** / **潮流趋势 10** / **品牌标杆 6**
+1. 打开 `styles/styles-catalog.md`（共 101 条风格），按产出形态定分区：
+   - 可点击的站点 / 落地页 / Dashboard → **网页 20** / **潮流趋势 19** / **品牌标杆 7**
    - 要翻页的 deck / PPT → **PPT 20**
    - 以数据为主角、能脱离交互独立阅读 → **信息图 20**
-   - 自用/专属配色基线 → **自有 8**（`docs/token-sets.md` 现提供 **12 套**可直接抄的配色 Token）
+   - 自用/专属配色基线 → **自有 15**（`docs/token-sets.md` 现提供 **22 套**可直接抄的配色 Token）
 2. **挑 3 个候选，配样张图**（`styles/previews/p-<id>.png`）。每个说清：风格名 + 为什么适合这次内容和受众 + 抄哪套色。
 3. 三个方向不要都落在「米白 + 留白 + 一点点缀」；至少一个大胆款。
 4. 把三个方向摆出来，**停下等用户选**。选定前不接功能、不做细节。
 
-`docs/handbook.md` 第 2 节有完整规则；8 套已在用的配色见 `docs/token-sets.md`。
+`docs/handbook.md` 第 2 节有完整规则；15 套已在用的配色见 `docs/token-sets.md`。
 
 ### 第 0 步 · 先分类
 

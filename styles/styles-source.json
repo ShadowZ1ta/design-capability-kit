@@ -1,7 +1,7 @@
 {
   "version": 1,
   "updated": "2026-12-25",
-  "total": 92,
+  "total": 101,
   "excluded": [
     {
       "name": "Active Theory",
@@ -2056,6 +2056,38 @@
       }
     },
     {
+      "id": "blue-glass-workbench",
+      "sec": "自有",
+      "temp": "中性",
+      "cn": "蓝色玻璃工作台",
+      "en": "Blue Glass Workbench",
+      "fid": "在用",
+      "fit": "B 类数据面板/看板：浅冰蓝底，玻璃只做侧栏与浮层，正文实底",
+      "dna": "浅冰蓝底 #eaf1fb（页面渐变 135deg #eff5ff→#e7effb 58%→#f3f7fd）+ 墨 #142e4d / 次 #284867 / 弱 #49627e、标题 #102c4d；唯一主色 #1756c9（hover #164ca9 / active #134bb5 / soft #edf4ff）；线 #d6e2f1；白卡 12px 圆角 + 0 3px 12px #193b6709；状态 ok #126b4b / warn #875500 / bad #b42335。玻璃只在侧栏与浮层：rgba(250,253,255,.92) + 1px #d0dff4 + 圆角 16 + backdrop-filter:blur(12px)。首张 KPI 卡整块 #1756c9 配白字。",
+      "impl": "玻璃只做三类表面（左侧导航栏、筛选条、弹层），正文卡片与表格永远实底白 #fff；表格首列吸顶 + 表头 #edf3fb、斑马 #f4f8fe、hover #edf4ff；190px 窄左栏 + 44px 点击区；数字 tabular-nums；只有浅色一档，不设深色皮肤；backdrop-filter 配不支持时的实底回退 + prefers-reduced-motion。对比度实测：墨/底 12.09:1、弱/白 6.30:1、白/主色 6.54:1。",
+      "font": "标准栈",
+      "ref": "自有项目（在用）：浅色蓝玻璃数据工作台，2026-12 定稿",
+      "hex": [
+        "#eaf1fb",
+        "#1756c9",
+        "#142e4d",
+        "#d6e2f1",
+        "#b42335"
+      ],
+      "mark": "浅冰蓝底+白卡；玻璃只在侧栏/筛选/浮层；首张 KPI 整块主色",
+      "preview": {
+        "motif": "dashboard",
+        "font": "sans",
+        "pal": [
+          "#EAF1FB",
+          "#142E4D",
+          "#1756C9",
+          "#B42335"
+        ],
+        "mode": "light"
+      }
+    },
+    {
       "id": "liquid-glass",
       "sec": "潮流趋势",
       "temp": "大胆",
@@ -2565,6 +2597,262 @@
           "#F8F7F5"
         ],
         "mode": "light"
+      }
+    },
+    {
+      "id": "light-saas-dashboard",
+      "sec": "自有",
+      "temp": "中性",
+      "cn": "浅色蓝灰 SaaS 看板",
+      "en": "Light Blue-Gray SaaS Dashboard",
+      "fid": "在用",
+      "fit": "数据看板、周报、取数汇报、验收统计（B 类）",
+      "dna": "浅灰底 #F4F6F9 + 白卡片 1px #E5E7EB 描边分层、无阴影；4px 蓝竖条区块标题（#2563EB）；6 列 KPI 栅格；12.5px 粘性表头高密度表；胶囊状态标签浅底深字；可复制文字块；控件 30px 高。标志元素：4px 蓝竖条、描边白卡、6 列 KPI 栅格。",
+      "impl": "令牌集中 :root，页面不另抄；.wrap max-width 1500；.sec 白底圆角 10 描边 #E5E7EB；表格包 .tw 限高滚动、th sticky；数值列左对齐 tabular-nums；图表内联 SVG 固定调色板；空值显示 —（不写 0）。",
+      "font": "-apple-system,\"PingFang SC\",\"Microsoft YaHei\",sans-serif",
+      "ref": "自有项目（在用）：现场交付数据看板，2026-12",
+      "hex": [
+        "#F4F6F9",
+        "#FFFFFF",
+        "#1F2937",
+        "#2563EB",
+        "#E5E7EB"
+      ],
+      "preview": {
+        "motif": "dashboard",
+        "font": "sans",
+        "pal": [
+          "#F4F6F9",
+          "#1F2937",
+          "#2563EB",
+          "#15803D"
+        ],
+        "mode": "light"
+      },
+      "mark": "4px 蓝竖条、描边白卡、6 列 KPI 栅格"
+    },
+    {
+      "id": "apple-three-column-light",
+      "sec": "自有",
+      "temp": "中性",
+      "cn": "三栏浅色 Apple 风",
+      "en": "Three-Column Light Apple",
+      "fid": "在用",
+      "fit": "在途盯办、SLA 倒计时、左导航+中清单+右详情",
+      "dna": "iOS 分组底 #f2f2f7 + 纯白面板 + .5px 细线；54px 毛玻璃顶栏（blur 20px saturate 180%）；272 / 456 / 1fr 三栏各自独立滚动；58px 倒计时大数字；左色条 + 小圆点状态；原生 <dialog> 二次确认。标志元素：毛玻璃顶栏、三栏独立滚动、左色条清单条目。",
+      "impl": "html,body height 100% + body overflow hidden；<1320px 收成 0 400px 1fr 并隐藏左栏；主色 #0071e3，状态色红橙黄绿；选中项左侧 3px 竖条 + #eaf2fe 底；详情限宽 620px；用原生 dialog，不手写遮罩层。",
+      "font": "-apple-system,\"SF Pro Text\",\"PingFang SC\",\"Microsoft YaHei\",sans-serif",
+      "ref": "自有项目（在用）：现场交付在途盯办页，2026-12",
+      "hex": [
+        "#f2f2f7",
+        "#ffffff",
+        "#1d1d1f",
+        "#0071e3",
+        "#ff3b30"
+      ],
+      "preview": {
+        "motif": "docs",
+        "font": "sans",
+        "pal": [
+          "#F2F2F7",
+          "#1D1D1F",
+          "#0071E3",
+          "#FF3B30"
+        ],
+        "mode": "light"
+      },
+      "mark": "毛玻璃顶栏、三栏独立滚动、左色条清单条目"
+    },
+    {
+      "id": "apple-simple-cards",
+      "sec": "自有",
+      "temp": "中性",
+      "cn": "Apple 风精简卡",
+      "en": "Apple-Style Simple Cards",
+      "fid": "在用",
+      "fit": "指标卡 + 表格的台账页、带手风琴的确认页",
+      "dna": "与三栏 Apple 同色系（#f2f2f7 / #1d1d1f / #0071e3）；无毛玻璃顶栏，标题直接压页面底；白卡圆角 12 + 极淡阴影 0 1px 2px rgba(0,0,0,.04)；指标卡 auto-fit 自适应列；低饱和状态色块；页签选中变实心蓝。标志元素：极淡阴影白卡、auto-fit 指标卡、实心蓝页签。",
+      "impl": ".top padding 22px 28px 10px 放标题；.cards auto-fit minmax(150px,1fr)；表格圆角 12 溢出隐藏；手风琴 .pp/.ph/.pb，dl 标签列固定 112px；确认按钮用 disabled 不隐藏；#toast 底部居中。",
+      "font": "-apple-system,\"SF Pro Text\",\"PingFang SC\",\"Microsoft YaHei\",sans-serif",
+      "ref": "自有项目（在用）：现场交付确认台/台账页，2026-12",
+      "hex": [
+        "#f2f2f7",
+        "#ffffff",
+        "#1d1d1f",
+        "#0071e3",
+        "#a05a00"
+      ],
+      "preview": {
+        "motif": "dashboard",
+        "font": "sans",
+        "pal": [
+          "#F2F2F7",
+          "#1D1D1F",
+          "#0071E3",
+          "#A05A00"
+        ],
+        "mode": "light"
+      },
+      "mark": "极淡阴影白卡、auto-fit 指标卡、实心蓝页签"
+    },
+    {
+      "id": "unified-portal-shell",
+      "sec": "自有",
+      "temp": "中性",
+      "cn": "统一门户壳",
+      "en": "Unified Portal Shell",
+      "fid": "在用",
+      "fit": "多页门户、文档、查询台：左导航 + 主区 + 右栏",
+      "dna": "纯白底 + #EFF3F4 极淡分隔；15px 正文；999px 胶囊导航项，选中加粗 + 底色；4px 圆角横条页签（56px 宽）；卡片圆角 16 极淡阴影；原色只做填充，白底文字用 -ink 变体（#1D9BF0 → #0E7CBF）。标志元素：胶囊导航、4px 横条页签、-ink 文字变体。",
+      "impl": "全站唯一 app.css，令牌集中 :root；.layout flex max 1400 + 侧栏 275 sticky（top 40px）+ 右栏 350；<1180 右栏 100% 换行不隐藏、.main{flex:1 1 0}；≤1024 侧栏收 68px 可 .pinned 浮层展开；导航由配置生成，当前页 aria-current=\"page\"。",
+      "font": "-apple-system,BlinkMacSystemFont,\"PingFang SC\",\"Hiragino Sans GB\",\"Segoe UI\",Roboto,sans-serif",
+      "ref": "自有项目（在用）：现场交付统一门户工作台，2026-12",
+      "hex": [
+        "#FFFFFF",
+        "#EFF3F4",
+        "#0F1419",
+        "#1D9BF0",
+        "#0E7CBF"
+      ],
+      "preview": {
+        "motif": "docs",
+        "font": "sans",
+        "pal": [
+          "#FFFFFF",
+          "#0F1419",
+          "#1D9BF0",
+          "#0E7CBF"
+        ],
+        "mode": "light"
+      },
+      "mark": "胶囊导航、4px 横条页签、-ink 文字变体"
+    },
+    {
+      "id": "warm-infographic-poster",
+      "sec": "自有",
+      "temp": "大胆",
+      "cn": "暖色信息图海报",
+      "en": "Warm Infographic Poster",
+      "fid": "在用",
+      "fit": "1920×1080 固定画布海报、汇报封面、参赛图",
+      "dna": "米纸底 #F7F2EA + 点阵背景（radial 26px）；深蓝墨字 #1E2A44；四组低饱和色（橄榄 #5D6B35 / 蓝 #2F5BEA / 珊瑚 #E46F5E / 琥珀 #E9A825）各配 -d 深色与 -l 浅底；大圆角 20–40；数字用 Avenir Next。标志元素：米纸点阵底、四组低饱和色、固定 1920×1080 画布。",
+      "impl": "html,body 固定 1920×1080 overflow hidden；导出 2 倍 3840×2160；分栏用绝对定位或固定 grid；不写媒体查询；只作固定画布，不适合响应式页面。",
+      "font": "\"PingFang SC\",\"Hiragino Sans GB\",\"Heiti SC\",sans-serif（数字 \"Avenir Next\"）",
+      "ref": "自有项目（在用）：现场交付参赛海报，2026-12",
+      "hex": [
+        "#F7F2EA",
+        "#1E2A44",
+        "#E46F5E",
+        "#2F5BEA",
+        "#E9A825"
+      ],
+      "preview": {
+        "motif": "poster",
+        "font": "sans",
+        "pal": [
+          "#F7F2EA",
+          "#1E2A44",
+          "#E46F5E",
+          "#2F5BEA"
+        ],
+        "mode": "light"
+      },
+      "mark": "米纸点阵底、四组低饱和色、固定 1920×1080 画布"
+    },
+    {
+      "id": "dark-tech-teaching-3d",
+      "sec": "自有",
+      "temp": "大胆",
+      "cn": "深色科技 3D 教学页",
+      "en": "Dark Tech 3D Tutorial",
+      "fid": "在用",
+      "fit": "3D 教学页、大屏演示：左画布 + 390px 右讲解栏",
+      "dna": "近黑底 #0b0f14 + 深蓝灰面板 #111823 + 细线 #1f2a37；浅灰字 #e6edf3 / #8b98a9；琥珀 #f2b23e 主强调 + 亮蓝 #4ea1ff 次强调；1fr 390px 左右分栏铺满视口。标志元素：近黑底 + 琥珀/亮蓝双强调、1fr 390px 分栏。",
+      "impl": "#app grid 1fr 390px、auto 1fr、100vh；body overflow hidden；仅配色与分栏参考，未做移动端适配（未验证）；3D 用 WebGL/Canvas 不在本库范围。",
+      "font": "-apple-system,BlinkMacSystemFont,\"PingFang SC\",\"Microsoft YaHei\",sans-serif",
+      "ref": "自有项目（在用）：现场交付 3D 教学页，2026-12",
+      "hex": [
+        "#0b0f14",
+        "#111823",
+        "#e6edf3",
+        "#f2b23e",
+        "#4ea1ff"
+      ],
+      "preview": {
+        "motif": "glow",
+        "font": "sans",
+        "pal": [
+          "#0B0F14",
+          "#E6EDF3",
+          "#F2B23E",
+          "#4EA1FF"
+        ],
+        "mode": "dark"
+      },
+      "mark": "近黑底 + 琥珀/亮蓝双强调、1fr 390px 分栏"
+    },
+    {
+      "id": "organic-biophilic",
+      "sec": "潮流趋势",
+      "temp": "安静",
+      "cn": "自然有机疗愈",
+      "en": "Organic Biophilic",
+      "fid": "82%",
+      "fit": "康养/健康 App、可持续与环保品牌页、有机食品电商、冥想与生活方式产品",
+      "dna": "配色米白底 #F5F5DC + 森林绿 #228B22 + 大地棕 #8B4513 + 天蓝 #87CEEB，低饱和自然调。字体人文无衬线。布局 16–24px 大圆角与不对称有机曲线（border-radius 多值变化）、流动的 SVG 叶形/波浪、柔和大范围阴影 0 8px 32px rgba(0,0,0,.08)。标志元素：有机曲线块面、植物/木石意象、土系自然配色、整体圆润无尖角。",
+      "impl": "纯 CSS 可还原约 82%：米色底 + 森林绿主强调 + 多值 border-radius（60% 40% 55% 45%）做有机块面，16–24px 圆角 + 大半径柔影；叶形/波浪用 SVG 曲线，木石/植物实拍纹理降级为纯色块与柔和渐变（天然材质照片拿不到就换风格）。",
+      "font": "Nunito / Source Han Sans SC / PingFang SC（人文无衬线）",
+      "ref": "nextlevelbuilder/ui-ux-pro-max-skill (MIT) · Organic Biophilic",
+      "hex": [
+        "#F5F5DC",
+        "#228B22",
+        "#8B4513",
+        "#87CEEB"
+      ],
+      "src": "nextlevelbuilder/ui-ux-pro-max-skill (MIT)",
+      "date": "2026-12",
+      "preview": {
+        "motif": "candy",
+        "font": "round",
+        "pal": [
+          "#F5F5DC",
+          "#223322",
+          "#228B22",
+          "#87CEEB"
+        ],
+        "mode": "light"
+      }
+    },
+    {
+      "id": "academia-scholarly",
+      "sec": "潮流趋势",
+      "temp": "中性",
+      "cn": "暗调学院派",
+      "en": "Academia Scholarly",
+      "fid": "85%",
+      "fit": "深度阅读与知识库、知识管理 App、文化类社区、个人品牌页、游戏世界观资料站",
+      "dna": "配色桃花心木深棕底 #1C1714 + 橡木面 #251E19 + 羊皮纸文字 #E8DFD4 + 黄铜 #C9A962 + 图书馆绯红 #8B2635。字体古典衬线（Cormorant Garamond 标题 / Crimson Pro 正文 / Cinzel 标签），标题首字下沉。布局拱形顶（border-radius 100px 100px 0 0）做 hero 与图卡、重暗角、卷首罗马数字编号、蜡封徽章。标志元素：桃花心木暗底、拱门造型、首字下沉、黄铜描边、朱红印章。",
+      "impl": "纯 CSS 可做约 85%：深棕渐变底 + 羊皮纸色文字，衬线字体栈，::first-letter 做首字下沉，拱形顶用 border-radius:100px 100px 0 0，暗角用 radial-gradient 叠层，黄铜色描边按钮与绯红强调。皮革/纸张实拍纹理与蜡封立体材质无法还原，降级为渐变与描边模拟。",
+      "font": "Cormorant Garamond / Crimson Pro / Cinzel（衬线）+ PingFang SC",
+      "ref": "nextlevelbuilder/ui-ux-pro-max-skill (MIT) · Academia (Scholarly Mobile)",
+      "hex": [
+        "#1C1714",
+        "#E8DFD4",
+        "#C9A962",
+        "#8B2635"
+      ],
+      "src": "nextlevelbuilder/ui-ux-pro-max-skill (MIT)",
+      "date": "2026-12",
+      "preview": {
+        "motif": "editorial",
+        "font": "serif",
+        "pal": [
+          "#1C1714",
+          "#E8DFD4",
+          "#C9A962",
+          "#8B2635"
+        ],
+        "mode": "dark"
       }
     },
     {

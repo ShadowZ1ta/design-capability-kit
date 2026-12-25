@@ -1,6 +1,6 @@
 # Design Capability Kit
 
-给 AI agent 用的前端设计能力包：**92 条可视风格（6 大分区） + 15 套可直接抄的配色令牌 + 3 个纯 CSS 微动效配方 + 一套「看像素」的视觉检查方法 + 能跑的脚本**。
+给 AI agent 用的前端设计能力包：**101 条可视风格（6 大分区） + 22 套可直接抄的配色令牌 + 3 个纯 CSS 微动效配方 + 一套「看像素」的视觉检查方法 + 能跑的脚本**。
 
 不是一个组件库。它解决的是三个更常见的问题：
 
@@ -10,7 +10,7 @@
 
 ## 长什么样
 
-风格库看板（68 条样张，可搜可筛）：
+风格库看板（101 条样张，可搜可筛）：
 
 ![风格库看板](docs/screenshots/style-board.png)
 
@@ -26,11 +26,11 @@
 |---|---|
 | `SKILL.md` | **给 agent 的执行清单**，一句话一步，直接照做 |
 | `docs/handbook.md` | 完整手册：铁律、令牌基线、页面分型、动效（含 3 个纯 CSS 微动效配方）、视觉检查方法论、坑清单 |
-| `docs/token-sets.md` | 15 套可直接抄的配色配方（8 套实战 + 4 套流行主题 + 3 套 VibeCoding 专题令牌） |
-| `styles/styles-catalog.md` | 92 条风格全表（id / 温度 / 名称 / 还原度 / 适用场景） |
-| `styles/previews/` | 92 张 480×320 样张，**挑方向先看图，不要读文字** |
+| `docs/token-sets.md` | 22 套可直接抄的配色配方（15 套实战 + 4 套流行主题 + 3 套 VibeCoding 专题令牌） |
+| `styles/styles-catalog.md` | 101 条风格全表（id / 温度 / 名称 / 还原度 / 适用场景） |
+| `styles/previews/` | 101 张 480×320 样张，**挑方向先看图，不要读文字** |
 | `styles/index.html` | 可筛选看板，浏览器直接打开 |
-| `recipes/tokens.css` | 令牌基线 + 8 套配色，直接引入 |
+| `recipes/tokens.css` | 令牌基线 + 22 套配色，直接引入 |
 | `recipes/starter.html` | 数据看板起步页（含筛选、宽表横滑、空态、深色） |
 | `scripts/qa_geometry.py` | 几何自检：越界 / 重叠 / 真实背景对比度 |
 | `scripts/layout_check.js` | SVG 图的 chip 位移与重叠检测 |
