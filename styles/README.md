@@ -1,13 +1,13 @@
 # styles · 风格库
 
-85 条可视风格，每条一张 480×320 样张。**挑方向先看图，不要读文字。**
+93 条可视风格，每条一张 480×320 样张。**挑方向先看图，不要读文字。**
 
 | 文件 | 说明 |
 |---|---|
 | `styles-source.json` | 唯一数据源。改风格改这里。 |
 | `styles.json` | 扁平化同内容，给脚本读。 |
 | `data.js` | 看板数据，`build_styles.py` 生成，勿手改。 |
-| `styles-catalog.md` | 85 条全表，`build_styles.py` 生成，勿手改。 |
+| `styles-catalog.md` | 93 条全表，`build_styles.py` 生成，勿手改。 |
 | `previews/p-<id>.png` | 样张，文件名与 `id` 一一对应。 |
 | `index.html` | 可搜索筛选看板，双击打开（图片是相对路径，必须和 `previews/` 同级）。 |
 

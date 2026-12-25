@@ -43,7 +43,7 @@
 }
 
 /* ============================================================
-   8 套已在真实项目用过的配色 —— 按需覆盖 :root
+   15 套已在真实项目用过的配色 —— 按需覆盖 :root
    规则：状态色只编码状态；分类一律中性标签；数据区不用渐变
    ============================================================ */
 
@@ -144,6 +144,55 @@
   --line: #586e75; --brand: #d33682; --brand-solid: #b8256c; --on-brand: #ffffff;
   --brand-soft: #123c47; --accent: #2aa198; --warn: #cb4b16; --bad: #dc322f;
   --r: 4px;
+}
+
+
+/* 14 · 浅色蓝灰 SaaS 看板（B 类数据看板/周报；描边分层、无阴影） */
+[data-theme="light-saas-dashboard"] {
+  --bg: #F4F6F9; --card: #ffffff; --ink: #1F2937; --ink-2: #4B5563; --muted: #6B7280;
+  --line: #E5E7EB; --brand: #2563EB; --brand-solid: #1D4ED8; --on-brand: #ffffff;
+  --brand-soft: #F9FAFB; --ok: #15803D; --warn: #92400E; --bad: #B91C1C;
+  --r: 10px;
+}
+
+/* 15 · 三栏浅色 Apple 风（在途盯办/清单；毛玻璃顶栏 + 三栏） */
+[data-theme="apple-three-column"] {
+  --bg: #f2f2f7; --card: #ffffff; --ink: #1d1d1f; --ink-2: #6e6e73; --muted: #8e8e93;
+  --line: #e5e5ea; --brand: #0071e3; --brand-solid: #005bb5; --on-brand: #ffffff;
+  --brand-soft: #eaf2fe; --ok: #34c759; --warn: #ff9500; --bad: #ff3b30;
+  --r: 14px;
+}
+
+/* 16 · Apple 风精简卡（指标卡+表格的台账页 / 手风琴确认卡） */
+[data-theme="apple-simple-cards"] {
+  --bg: #f2f2f7; --card: #ffffff; --ink: #1d1d1f; --ink-2: #6e6e73; --muted: #8e8e93;
+  --line: #e5e5ea; --brand: #0071e3; --brand-solid: #005bb5; --on-brand: #ffffff;
+  --brand-soft: #eaf2fe; --ok: #1a7a37; --warn: #a05a00; --bad: #c9271c;
+  --r: 12px;
+}
+
+/* 17 · 统一门户壳（多页门户/文档/查询台；左导航 + 主区 + 右栏） */
+[data-theme="unified-portal"] {
+  --bg: #FFFFFF; --card: #F7F9F9; --ink: #0F1419; --ink-2: #536471; --muted: #71767B;
+  --line: #EFF3F4; --brand: #1D9BF0; --brand-solid: #1A8CD8; --on-brand: #ffffff;
+  --brand-soft: #E1E8ED; --ok: #00BA7C; --warn: #8A6A00; --bad: #C4121C;
+  --r: 16px;
+}
+
+/* 18 · 暖色信息图海报（1920×1080 固定画布；不适合响应式页面） */
+[data-theme="warm-poster"] {
+  --bg: #F7F2EA; --card: #FDF7F3; --ink: #1E2A44; --ink-2: #4B556A; --muted: #8A90A0;
+  --line: #E4D9C8; --brand: #2F5BEA; --brand-solid: #2448C0; --on-brand: #ffffff;
+  --brand-soft: #E1E9FD; --accent: #E46F5E; --ok: #5D6B35; --warn: #E9A825; --bad: #B44A3A;
+  --r: 24px;
+}
+
+/* 19 · 深色科技 3D 教学页（3D 教学 / 大屏演示；仅配色与分栏） */
+[data-theme="dark-tech-3d"] {
+  --bg: #0b0f14; --card: #111823; --ink: #e6edf3; --ink-2: #8b98a9; --muted: #6b7787;
+  --line: #1f2a37; --brand: #f2b23e; --brand-solid: #d99a22; --on-brand: #1a1200;
+  --brand-soft: #2a2317; --accent: #4ea1ff; --ok: #4ea1ff; --warn: #f2b23e; --bad: #e5533d;
+  --r: 10px;
 }
 
 /* ============================================================

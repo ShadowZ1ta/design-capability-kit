@@ -1,4 +1,4 @@
-# 风格总目录（85 条）
+# 风格总目录（93 条）
 
 由 `styles-source.json` 生成，改源数据后重跑 `scripts/build_styles.py` 即可，勿手改本文件。
 
@@ -80,7 +80,7 @@
 | `scientific-figure-plate` | 安静 | 科学期刊图版 | Scientific Figure Plate | 96% | 研究结论、方法对比、需要同行审阅质感的严谨数据、多子图组合 |
 | `swiss-grid-report` | 安静 | 瑞士网格年报 | Swiss Grid Report | 97% | 企业年报、机构报告、需要长期沿用一套版式的系列文档 |
 
-## 潮流趋势（2026 前沿与配色）（10）
+## 潮流趋势（2026 前沿与配色）（12）
 
 | id | 温度 | 名称 | English | 还原度 | 最适合 |
 |---|---|---|---|---|---|
@@ -94,6 +94,8 @@
 | `catppuccin-mocha` | 中性 | 莫兰迪暗色 Catppuccin | Catppuccin Mocha | 98% | 开发者工具控制台、终端文档、夜间代码演示、个人技术站 |
 | `bubblegum-pop` | 大胆 | 泡泡糖元气撞色 | Bubblegum Pop | 96% | 二次元活动页、甜品/盲盒展示、趣味卡片集、轻快个人站点 |
 | `retro-arcade` | 大胆 | 复古街机荧光 | Retro Arcade | 95% | 独立游戏展示、编程挑战榜单、极客玩具页、暗色趣味面板 |
+| `organic-biophilic` | 安静 | 自然有机疗愈 | Organic Biophilic | 82% | 康养/健康 App、可持续与环保品牌页、有机食品电商、冥想与生活方式产品 |
+| `academia-scholarly` | 中性 | 暗调学院派 | Academia Scholarly | 85% | 深度阅读与知识库、知识管理 App、文化类社区、个人品牌页、游戏世界观资料站 |
 
 ## 品牌标杆（DESIGN.md）（6）
 
@@ -106,7 +108,7 @@
 | `brand-stripe` | 中性 | Stripe 流体斜切金融美学 | Brand · Stripe | 92% | 支付/金融基础设施、API 开发者平台、数据可信度要求极高的企业落地页 |
 | `brand-ysl-editorial` | 安静 | YSL 高定极简黑白 | Brand · YSL Editorial | 98% | 高定品牌画册、极简作品集、摄影/建筑展陈页、零装饰产品说明书 |
 
-## 自有（在用配色）（9）
+## 自有（在用配色）（15）
 
 | id | 温度 | 名称 | English | 还原度 | 最适合 |
 |---|---|---|---|---|---|
@@ -119,3 +121,9 @@
 | `handbook-illustration` | 中性 | 手帐插画入页 | Handbook Illustration Page | 手法 | 菜谱、旅行、生活记录类内容页；需要「暖、非官方」调性 |
 | `glassmorphism-panel` | 中性 | 玻璃拟态面板 | Glassmorphism Panel | 手法 | 让后台「好看」的氛围层：顶部概览卡、悬浮工具条、首屏 hero 卡 |
 | `blue-glass-workbench` | 中性 | 蓝色玻璃工作台 | Blue Glass Workbench | 在用 | B 类数据面板/看板：浅冰蓝底，玻璃只做侧栏与浮层，正文实底 |
+| `light-saas-dashboard` | 中性 | 浅色蓝灰 SaaS 看板 | Light Blue-Gray SaaS Dashboard | 在用 | 数据看板、周报、取数汇报、验收统计（B 类） |
+| `apple-three-column-light` | 中性 | 三栏浅色 Apple 风 | Three-Column Light Apple | 在用 | 在途盯办、SLA 倒计时、左导航+中清单+右详情 |
+| `apple-simple-cards` | 中性 | Apple 风精简卡 | Apple-Style Simple Cards | 在用 | 指标卡 + 表格的台账页、带手风琴的确认页 |
+| `unified-portal-shell` | 中性 | 统一门户壳 | Unified Portal Shell | 在用 | 多页门户、文档、查询台：左导航 + 主区 + 右栏 |
+| `warm-infographic-poster` | 大胆 | 暖色信息图海报 | Warm Infographic Poster | 在用 | 1920×1080 固定画布海报、汇报封面、参赛图 |
+| `dark-tech-teaching-3d` | 大胆 | 深色科技 3D 教学页 | Dark Tech 3D Tutorial | 在用 | 3D 教学页、大屏演示：左画布 + 390px 右讲解栏 |
