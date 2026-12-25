@@ -138,6 +138,45 @@
   --r: 4px;
 }
 
+/* 13 · 复古消费电子工业风（源自 VibeCoding 6-Site Study: Variant Fig Mint / TERMINAL_85 · Framer Pluto Aerospace） */
+[data-theme="retro-hardware"] {
+  --bg: #efece6; --card: #f7f5f0; --ink: #18181a; --ink-2: #4a4945; --muted: #65625c;
+  --line: #d6d1c7; --brand: #d14120; --brand-solid: #b53517; --on-brand: #ffffff;
+  --brand-soft: #f7e4df; --accent: #3d403c; --ok: #1d6f42; --warn: #a15207; --bad: #b42318;
+  --r: 4px;
+}
+[data-theme="retro-hardware"][data-dark] {
+  --bg: #171715; --card: #21201d; --ink: #efece6; --ink-2: #c6c1b7; --muted: #9d988f;
+  --line: #36342f; --brand: #f06543; --brand-solid: #c93d1d; --on-brand: #ffffff;
+  --brand-soft: #31211d; --accent: #d6d1c7; --ok: #58c58b; --warn: #ffb454; --bad: #ff7a70;
+}
+
+/* 14 · 静奢衬线商业信任风（源自 VibeCoding 6-Site Study: Framer Gallery Nivoda B2B Editorial Serif） */
+[data-theme="quiet-luxury"] {
+  --bg: #faf9f7; --card: #ffffff; --ink: #1c1924; --ink-2: #4e4959; --muted: #6c6678;
+  --line: #e7e3ec; --brand: #6d4aff; --brand-solid: #5535e5; --on-brand: #ffffff;
+  --brand-soft: #efeafd; --accent: #c5b6f2; --ok: #1a7347; --warn: #9f580a; --bad: #b42318;
+  --r: 12px;
+}
+[data-theme="quiet-luxury"][data-dark] {
+  --bg: #121018; --card: #1b1824; --ink: #f4f1f8; --ink-2: #c4bdd1; --muted: #9990aa;
+  --line: #2d283b; --brand: #9d85ff; --brand-solid: #6d4aff; --on-brand: #ffffff;
+  --brand-soft: #26203a; --accent: #c5b6f2; --ok: #5dd196; --warn: #f8bd66; --bad: #ff7c7c;
+}
+
+/* 15 · AI Agent 协同画布风（源自 VibeCoding 6-Site Study: 21st.dev AI Chats / Canvas / Taste） */
+[data-theme="ai-workspace"] {
+  --bg: #fafafa; --card: #ffffff; --ink: #111318; --ink-2: #4b5563; --muted: #667085;
+  --line: #e5e7eb; --brand: #4f46e5; --brand-solid: #4338ca; --on-brand: #ffffff;
+  --brand-soft: #eef2ff; --accent: #10b981; --ok: #0e8a5f; --warn: #a15207; --bad: #dc2626;
+  --r: 10px;
+}
+[data-theme="ai-workspace"][data-dark] {
+  --bg: #0f1115; --card: #171a21; --ink: #f3f4f6; --ink-2: #b6becb; --muted: #8f99a8;
+  --line: #272c36; --brand: #818cf8; --brand-solid: #4f46e5; --on-brand: #ffffff;
+  --brand-soft: #1f2338; --accent: #34d399; --ok: #4dd7a0; --warn: #fbbf24; --bad: #f87171;
+}
+
 /* ============================================================
    工具类（每个页面都该有）
    ============================================================ */

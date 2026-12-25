@@ -59,6 +59,12 @@ SOFTWARE.
 - **使用范围**：`docs/handbook.md` 第 5.3 节中 3 个纯 CSS 微动效配方（流光描边卡 Border Beam、扫光 CTA 按钮 Shimmer Button、Bento 悬浮微抬）的交互设计思路（本仓库提供零依赖纯 CSS 最小实现）。
 - **许可协议**：**MIT License**
 
+### 6. VibeCoding 6 站公开设计模式抽象（2026-12 新增 8 条风格与 3 套主题令牌）
+- **参考来源**：
+  - **Codrops Demos Hub**（https://github.com/codrops，MIT）：`SeamTransitions` / `LookbookHoverEffects` / `InlineHoverReveals` 动效与接缝交互思路；
+  - **Variant / Made with Readymag / Framer Gallery / 21st.dev / Mobbin**：公开页面视觉风格、交互锚点、Agent 工作流与生产界面密度模式的文字抽象总结（注：Variant 已公告 2027-01-01 下线并转向 Gestalt）。
+- **使用范围**：`styles/styles-source.json` 新增的 8 条风格（`retro-hardware-industrial`、`editorial-collage-zine`、`quiet-luxury-b2b-serif`、`japanese-archival-journal`、`diegetic-tactile-world`、`dark-shader-editorial`、`ai-agent-workspace`、`production-saas-clarity`）及 `recipes/tokens.css` 13–15 号主题令牌；不含任何第三方截图、商标或复制源码。
+
 ---
 
 ## 风格参照与样张说明

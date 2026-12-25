@@ -1,4 +1,4 @@
-# 风格总目录（84 条）
+# 风格总目录（92 条）
 
 由 `styles-source.json` 生成，改源数据后重跑 `scripts/build_styles.py` 即可，勿手改本文件。
 
@@ -80,7 +80,7 @@
 | `scientific-figure-plate` | 安静 | 科学期刊图版 | Scientific Figure Plate | 96% | 研究结论、方法对比、需要同行审阅质感的严谨数据、多子图组合 |
 | `swiss-grid-report` | 安静 | 瑞士网格年报 | Swiss Grid Report | 97% | 企业年报、机构报告、需要长期沿用一套版式的系列文档 |
 
-## 潮流趋势（2026 前沿与配色）（10）
+## 潮流趋势（2026 前沿与配色）（17）
 
 | id | 温度 | 名称 | English | 还原度 | 最适合 |
 |---|---|---|---|---|---|
@@ -94,8 +94,15 @@
 | `catppuccin-mocha` | 中性 | 莫兰迪暗色 Catppuccin | Catppuccin Mocha | 98% | 开发者工具控制台、终端文档、夜间代码演示、个人技术站 |
 | `bubblegum-pop` | 大胆 | 泡泡糖元气撞色 | Bubblegum Pop | 96% | 二次元活动页、甜品/盲盒展示、趣味卡片集、轻快个人站点 |
 | `retro-arcade` | 大胆 | 复古街机荧光 | Retro Arcade | 95% | 独立游戏展示、编程挑战榜单、极客玩具页、暗色趣味面板 |
+| `retro-hardware-industrial` | 中性 | 复古消费电子工业风 | Retro Hardware Industrial | 92% | 硬件/音频/极客产品发布页、参数规格面板、工具类落地页 |
+| `editorial-collage-zine` | 大胆 | 杂志自由拼贴与实验排版 | Editorial Collage Zine | 82% | 品牌专题页、创意工作室官网、摄影/展览画册、实验性长文头图 |
+| `quiet-luxury-b2b-serif` | 安静 | 静奢衬线商业信任风 | Quiet Luxury B2B Serif | 95% | 高客单 B2B 平台、财富/珠宝/咨询官网、强调信任与克制的品牌落地页 |
+| `japanese-archival-journal` | 安静 | 日式留白手记档案风 | Japanese Archival Journal | 96% | 读书笔记/知识库索引、个人档案作品集、长文手记与目录式内容站 |
+| `diegetic-tactile-world` | 大胆 | 世界观拟真交互风 | Diegetic Tactile World | 76% | 概念品牌发布页、沉浸式产品体验、互动故事页、特色个人展示站 |
+| `dark-shader-editorial` | 大胆 | 暗色实验动效画册风 | Dark Shader & Seam Editorial | 78% | 创意机构官网、视觉作品集、A 类先锋发布首屏与交互实验页 |
+| `ai-agent-workspace` | 中性 | AI Agent 协同画布风 | AI Agent Workspace | 95% | AI 对话与多模态工作台、Agent 任务画布、代码评审/引用溯源工具页 |
 
-## 品牌标杆（DESIGN.md）（6）
+## 品牌标杆（DESIGN.md）（7）
 
 | id | 温度 | 名称 | English | 还原度 | 最适合 |
 |---|---|---|---|---|---|
@@ -105,6 +112,7 @@
 | `brand-raycast` | 大胆 | Raycast 猩红暗黑效率台 | Brand · Raycast | 95% | 命令行/启动器工具、快捷键面板、极客桌面软件发布页 |
 | `brand-stripe` | 中性 | Stripe 流体斜切金融美学 | Brand · Stripe | 92% | 支付/金融基础设施、API 开发者平台、数据可信度要求极高的企业落地页 |
 | `brand-ysl-editorial` | 安静 | YSL 高定极简黑白 | Brand · YSL Editorial | 98% | 高定品牌画册、极简作品集、摄影/建筑展陈页、零装饰产品说明书 |
+| `production-saas-clarity` | 安静 | 大厂真品高密实用风 | Production SaaS Clarity | 97% | B 类 SaaS 后台、金融/效率应用、多步引导与设置表单、高可用生产级产品界面 |
 
 ## 自有（在用配色）（8）
 

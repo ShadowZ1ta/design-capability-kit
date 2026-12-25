@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated": "2026-11-25",
-  "total": 84,
+  "updated": "2026-12-25",
+  "total": 92,
   "excluded": [
     {
       "name": "Active Theory",
@@ -2563,6 +2563,262 @@
           "#000000",
           "#141414",
           "#F8F7F5"
+        ],
+        "mode": "light"
+      }
+    },
+    {
+      "id": "retro-hardware-industrial",
+      "sec": "潮流趋势",
+      "temp": "中性",
+      "cn": "复古消费电子工业风",
+      "en": "Retro Hardware Industrial",
+      "fid": "92%",
+      "fit": "硬件/音频/极客产品发布页、参数规格面板、工具类落地页",
+      "dna": "暖米灰机壳底 #EFECE6 + 碳黑墨 #18181A + 1px 细灰隔线 #D6D1C7 + 唯一警示朱红 #D14120（仅用于主按钮与激活指标），等宽字体对齐规格参数，4px 紧致圆角，呈现精密仪器感。",
+      "impl": "纯 CSS 即可 92% 还原：CSS Grid 参数表 + tabular-nums 等宽数值 + 1px 实线分隔代替阴影，禁大面积彩色渐变与模糊玻璃；可配合 recipes/tokens.css 的 [data-theme=\"retro-hardware\"]。",
+      "font": "JetBrains Mono / Space Grotesk / PingFang SC",
+      "ref": "Variant (Fig Mint / TERMINAL_85) · Framer Gallery (Pluto Aerospace)",
+      "hex": [
+        "#EFECE6",
+        "#18181A",
+        "#D14120",
+        "#D6D1C7"
+      ],
+      "src": "VibeCoding 6-Site Study (2026-12)",
+      "date": "2026-12",
+      "preview": {
+        "motif": "swiss",
+        "font": "mono",
+        "pal": [
+          "#EFECE6",
+          "#18181A",
+          "#D14120",
+          "#D6D1C7"
+        ],
+        "mode": "light"
+      }
+    },
+    {
+      "id": "editorial-collage-zine",
+      "sec": "潮流趋势",
+      "temp": "大胆",
+      "cn": "杂志自由拼贴与实验排版",
+      "en": "Editorial Collage Zine",
+      "fid": "82%",
+      "fit": "品牌专题页、创意工作室官网、摄影/展览画册、实验性长文头图",
+      "dna": "暖新闻纸底 #F7F5F0 + 墨黑巨字 #121212 + 印章红 #C92A2A 与绀蓝 #1D3557 小面积撞色，非对称跨页、图文微叠压、左侧竖向极简目录轨，把字号当成视觉图形。",
+      "impl": "纯 CSS Grid 跨列 + 局部负 margin 叠压可还原 82%；仅限 A 类发布页/C 类专题页，严禁用于 B 类数据看板；390px 窄屏必须退化为干净单列流、取消重叠以防裁切。",
+      "font": "Source Han Serif SC / Editorial New fallback / PingFang SC",
+      "ref": "Made with Readymag (Websites of the Year / Editorial Spreads)",
+      "hex": [
+        "#F7F5F0",
+        "#121212",
+        "#C92A2A",
+        "#1D3557"
+      ],
+      "src": "VibeCoding 6-Site Study (2026-12)",
+      "date": "2026-12",
+      "preview": {
+        "motif": "memphis",
+        "font": "serif",
+        "pal": [
+          "#F7F5F0",
+          "#121212",
+          "#C92A2A",
+          "#1D3557"
+        ],
+        "mode": "light"
+      }
+    },
+    {
+      "id": "quiet-luxury-b2b-serif",
+      "sec": "潮流趋势",
+      "temp": "安静",
+      "cn": "静奢衬线商业信任风",
+      "en": "Quiet Luxury B2B Serif",
+      "fid": "95%",
+      "fit": "高客单 B2B 平台、财富/珠宝/咨询官网、强调信任与克制的品牌落地页",
+      "dna": "象牙白底 #FAF9F7 + 深李墨 #1C1924 + 克制紫蓝点缀 #6D4AFF + 浅紫柔面 #E9E3F8；编辑衬线大标题搭干净无衬线正文，克制留白与高清实景图建立专业信任。",
+      "impl": "纯 CSS 即可 95% 还原：衬线标题斜体/常规层次对比 + 柔紫面板仅限 1–2 个主张区，禁用刺眼荧光渐变与霓虹光效；可配合 recipes/tokens.css 的 [data-theme=\"quiet-luxury\"]。",
+      "font": "Source Han Serif SC / Georgia / PingFang SC",
+      "ref": "Framer Gallery (Nivoda B2B Editorial Serif)",
+      "hex": [
+        "#FAF9F7",
+        "#1C1924",
+        "#6D4AFF",
+        "#E9E3F8"
+      ],
+      "src": "VibeCoding 6-Site Study (2026-12)",
+      "date": "2026-12",
+      "preview": {
+        "motif": "warm",
+        "font": "serif",
+        "pal": [
+          "#FAF9F7",
+          "#1C1924",
+          "#6D4AFF",
+          "#E9E3F8"
+        ],
+        "mode": "light"
+      }
+    },
+    {
+      "id": "japanese-archival-journal",
+      "sec": "潮流趋势",
+      "temp": "安静",
+      "cn": "日式留白手记档案风",
+      "en": "Japanese Archival Journal",
+      "fid": "96%",
+      "fit": "读书笔记/知识库索引、个人档案作品集、长文手记与目录式内容站",
+      "dna": "和纸米底 #F4F1EA + 墨灰正文 #23211E + 靛灰目录索引 #3B526B + 朱印日期/编号 #B84A39；细线档案索引表格、 generous 行高（1.75–1.85）、日期与分类右对齐。",
+      "impl": "纯 CSS 即可 96% 还原：1px 细水平线列表 + 竖排/固定侧边目录 + 衬线正文配等宽档案编号，禁用阴影卡片堆砌；适配 C 类长文，可叠加行内词悬停/聚焦展开。",
+      "font": "Noto Serif SC / Shippori Mincho fallback / PingFang SC",
+      "ref": "Variant (言語の記録) · Codrops Archival Storytelling",
+      "hex": [
+        "#F4F1EA",
+        "#23211E",
+        "#3B526B",
+        "#B84A39"
+      ],
+      "src": "VibeCoding 6-Site Study (2026-12)",
+      "date": "2026-12",
+      "preview": {
+        "motif": "swiss",
+        "font": "serif",
+        "pal": [
+          "#F4F1EA",
+          "#23211E",
+          "#3B526B",
+          "#B84A39"
+        ],
+        "mode": "light"
+      }
+    },
+    {
+      "id": "diegetic-tactile-world",
+      "sec": "潮流趋势",
+      "temp": "大胆",
+      "cn": "世界观拟真交互风",
+      "en": "Diegetic Tactile World",
+      "fid": "76%",
+      "fit": "概念品牌发布页、沉浸式产品体验、互动故事页、特色个人展示站",
+      "dna": "剧场暗底 #13161B + 暖白纸字 #F5EFE6 + 琥珀指示灯 #F0C068 + 信号绿状态 #6BC497；全站围绕一个具象物理隐喻（舷窗/书架/仪表盘），控件即道具而非悬浮工具条。",
+      "impl": "降级策略：无 3D/WebGL 时用纯 CSS 暖聚光（radial-gradient）+ 单一轻量交互锚点（如拉帘开关/拨盘/灯开关切换场景），触屏退化为点击切换，B 类工具台严禁使用。",
+      "font": "Manrope / PingFang SC / JetBrains Mono",
+      "ref": "Framer Gallery (Loiter Airways / Pluto Aerospace) · Variant (Shelf Life)",
+      "hex": [
+        "#13161B",
+        "#F5EFE6",
+        "#F0C068",
+        "#6BC497"
+      ],
+      "src": "VibeCoding 6-Site Study (2026-12)",
+      "date": "2026-12",
+      "preview": {
+        "motif": "gallery",
+        "font": "sans",
+        "pal": [
+          "#13161B",
+          "#F5EFE6",
+          "#F0C068",
+          "#6BC497"
+        ],
+        "mode": "dark"
+      }
+    },
+    {
+      "id": "dark-shader-editorial",
+      "sec": "潮流趋势",
+      "temp": "大胆",
+      "cn": "暗色实验动效画册风",
+      "en": "Dark Shader & Seam Editorial",
+      "fid": "78%",
+      "fit": "创意机构官网、视觉作品集、A 类先锋发布首屏与交互实验页",
+      "dna": "炭夜黑底 #0B0C0E + 暖石白字 #ECE9E2 + 酸性青黄主点缀 #D4FF3F + 钴蓝副点缀 #4E7BFF；注重区块接缝过渡、非直线边缘悬停揭示与高速对比的排版节奏。",
+      "impl": "降级策略：原站大量 WebGL/TSL Shader 仅作 L3 思路借鉴；纯 HTML/CSS 下改用 clip-path 多边形擦除（260ms）+ 区块接缝渐变遮罩，并在 prefers-reduced-motion 下回退静态帧，严禁带入 B 类数据区。",
+      "font": "Space Grotesk / Host Grotesk fallback / PingFang SC",
+      "ref": "Codrops Demos Hub (SeamTransitions / LookbookHoverEffects / InlineHoverReveals, MIT)",
+      "hex": [
+        "#0B0C0E",
+        "#ECE9E2",
+        "#D4FF3F",
+        "#4E7BFF"
+      ],
+      "src": "Codrops (MIT) / VibeCoding 6-Site Study (2026-12)",
+      "date": "2026-12",
+      "preview": {
+        "motif": "poster",
+        "font": "geo",
+        "pal": [
+          "#0B0C0E",
+          "#ECE9E2",
+          "#D4FF3F",
+          "#4E7BFF"
+        ],
+        "mode": "dark"
+      }
+    },
+    {
+      "id": "ai-agent-workspace",
+      "sec": "潮流趋势",
+      "temp": "中性",
+      "cn": "AI Agent 协同画布风",
+      "en": "AI Agent Workspace",
+      "fid": "95%",
+      "fit": "AI 对话与多模态工作台、Agent 任务画布、代码评审/引用溯源工具页",
+      "dna": "冷白底 #FAFAFA + 纯白卡片 + 墨黑主字 #111318 + 靛蓝强调 #4F46E5 + 翠绿完成态 #10B981；流式思考态与取数态分离、并排 A/B 对比画布、代码行内批注与来源标签。",
+      "impl": "纯 CSS 即可 95% 还原：双栏/三栏 Bento 工作区 + 1px 细灰边 #E5E7EB + 10px 工程圆角 + diff 式批注高亮；可配合 recipes/tokens.css 的 [data-theme=\"ai-workspace\"]，禁常驻彩色发光。",
+      "font": "Geist / Manrope / PingFang SC",
+      "ref": "21st.dev (AI Chats / Canvas / Taste / Design Bug Bot)",
+      "hex": [
+        "#FAFAFA",
+        "#111318",
+        "#4F46E5",
+        "#10B981"
+      ],
+      "src": "VibeCoding 6-Site Study (2026-12)",
+      "date": "2026-12",
+      "preview": {
+        "motif": "docs",
+        "font": "sans",
+        "pal": [
+          "#FAFAFA",
+          "#111318",
+          "#4F46E5",
+          "#10B981"
+        ],
+        "mode": "light"
+      }
+    },
+    {
+      "id": "production-saas-clarity",
+      "sec": "品牌标杆",
+      "temp": "安静",
+      "cn": "大厂真品高密实用风",
+      "en": "Production SaaS Clarity",
+      "fid": "97%",
+      "fit": "B 类 SaaS 后台、金融/效率应用、多步引导与设置表单、高可用生产级产品界面",
+      "dna": "冷灰底 #F8F9FA + 炭黑墨 #171A1F + 可靠蓝主操作 #1D5EE0 + 明确绿成功态 #16A34A；严格信息密度、清晰表单分组、成熟用户旅程（登录/引导/空态/错态/权限/设置）全覆盖。",
+      "impl": "纯 CSS 即可 97% 还原：遵循 80/20 成熟模式直接复用大厂验证过的流程结构，按钮字号 ≥12px、热区 ≥44px、数字强制 tabular-nums，状态 7 件套齐全；零装饰渐变与浮空特效。",
+      "font": "Geist / -apple-system / PingFang SC",
+      "ref": "Mobbin (600K+ Shipped Apps: Wise / Notion / Slack / Linear)",
+      "hex": [
+        "#F8F9FA",
+        "#171A1F",
+        "#1D5EE0",
+        "#16A34A"
+      ],
+      "src": "VibeCoding 6-Site Study (2026-12)",
+      "date": "2026-12",
+      "preview": {
+        "motif": "dashboard",
+        "font": "sans",
+        "pal": [
+          "#F8F9FA",
+          "#171A1F",
+          "#1D5EE0",
+          "#16A34A"
         ],
         "mode": "light"
       }
